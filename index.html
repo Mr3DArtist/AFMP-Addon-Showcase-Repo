@@ -5661,101 +5661,12 @@ html.dark .hero-copy-card:hover {
 <!-- GALLERY — product showcase strip, right below the top bar     -->
 <!-- ============================================================ -->
 <section class="gallery-section" id="gallery" aria-label="More add ons by Mr3D">
-  <span class="seam-label">More from Mr3D</span>
   <div class="container">
-    <div class="gallery-head">
-      <div class="gallery-controls" style="margin-left:auto;">
-        <button class="g-arrow" id="gPrev" aria-label="Previous products" disabled>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
-        </button>
-        <button class="g-arrow" id="gNext" aria-label="Next products">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="m3-wrap">
-      <div class="gallery-viewport" id="gViewport">
-        <ul class="gallery-track" id="gTrack">
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_blank" rel="noopener noreferrer">
-              <span class="g-frame">
-                <span class="g-ph gp-5" role="img" aria-label="Add on 05">
-                  <!-- ⚠ the .gp-5 gradient stays behind this image: it is the fallback
-                       that shows if the remote file fails, same as every other card.
-                       Replace the caption name/alt when this slot gets a real product. -->
-                  <img src="https://mr3dpageclips.carrd.co/assets/images/image16.jpg?v=a689dffb" alt="Add on 05" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-                <!-- badge renamed NEW → Star (owner, 2026-09-30) and then Star → Flagship
-                     (owner, 2026-10-11). TEXT ONLY: the `.hot` class is untouched, and it
-                     is the same class all three badges on this track use, so the styling is
-                     identical to before the rename. -->
-                <span class="g-ph-tag hot">Flagship</span>
-              </span>
-              <span class="g-caption"><span class="g-name">Add on 05</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/products/gobos-master?ref=473" target="_blank" rel="noopener">
-              <span class="g-frame">
-                <span class="g-ph gp-1" role="img" aria-label="Auto Face MoCap Pro">
-                  <img src="https://mr3d.carrd.co/assets/images/image06.jpg?v=c88b4758" alt="Auto Face MoCap Pro" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-                <span class="g-ph-tag hot">Featured</span>
-              </span>
-              <span class="g-caption"><span class="g-name">Auto Face MoCap Pro</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/products/decalify?ref=473" target="_blank" rel="noopener">
-              <span class="g-frame">
-                <span class="g-ph gp-2" role="img" aria-label="True Dark Themes Pack">
-                  <img src="https://mr3d.carrd.co/assets/images/image07.jpg?v=c88b4758" alt="True Dark Themes Pack" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-              </span>
-              <span class="g-caption"><span class="g-name">True Dark Themes Pack</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/products/true-dark-blender-themes-pack?ref=473" target="_blank" rel="noopener">
-              <span class="g-frame">
-                <span class="g-ph gp-3" role="img" aria-label="Gobos Master">
-                  <img src="https://mr3d.carrd.co/assets/images/image02.jpg?v=c88b4758" alt="Gobos Master" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-              </span>
-              <span class="g-caption"><span class="g-name">Gobos Master</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-          <!-- 6th slot — placeholder. To make it a real product, replace the href,
-               the caption name, and put an <img src="..."> inside .g-ph (the
-               gradient behind it is only what shows when there is no image). -->
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/products/tabflow?ref=473" target="_blank" rel="noopener noreferrer">
-              <span class="g-frame">
-                <span class="g-ph gp-6" role="img" aria-label="Add on 06">
-                  <!-- ⚠ .gp-6 stays behind this image: it is the fallback that shows if
-                       the remote file fails, same as every other card. -->
-                  <img src="https://mr3dpageclips.carrd.co/assets/images/image17.jpg?v=c5be56da" alt="Add on 06" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-                <span class="g-ph-tag hot">Time-Saver</span>
-              </span>
-              <span class="g-caption"><span class="g-name">Add on 06</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-          <li class="g-card">
-            <a class="g-thumb" href="https://superhivemarket.com/creators/mr3d?ref=473" target="_blank" rel="noopener">
-              <span class="g-frame">
-                <span class="g-ph gp-4" role="img" aria-label="Decalify">
-                  <img src="https://mr3d.carrd.co/assets/images/image08.gif?v=c88b4758" alt="Decalify" style="width:100%;height:100%;object-fit:cover;display:block;" />
-                </span>
-              </span>
-              <span class="g-caption"><span class="g-name">Decalify</span><span class="g-cta">View &rarr;</span></span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    <div class="gallery-dots" id="gDots" role="tablist" aria-label="Gallery pages"></div>
-    </div>
+    <iframe id="productsFrame" src="https://mr3dartist.github.io/mr3d-products/"
+            title="Mr3D products"
+            allowtransparency="true"
+            style="display:block;width:100%;height:300px;border:0;border-radius:24px;background:transparent;color-scheme:normal;"
+            loading="eager"></iframe>
   </div>
 </section>
 
@@ -7618,6 +7529,7 @@ html.dark .hero-copy-card:hover {
   var cards = track ? track.children : [];
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  if (viewport && track && prevBtn && nextBtn && dotsWrap) {
   // Entrance stagger for cards
   if (cards.length) {
     Array.prototype.forEach.call(cards, function (c, i) {
@@ -8172,6 +8084,8 @@ html.dark .hero-copy-card:hover {
     window.addEventListener('load', watchBars);
     document.addEventListener('visibilitychange', barSyncAll);
   })();
+
+  }
 
   /* ---------- 8. Hero clip player — progress bar + play/pause ----------
      This used to be a placeholder that printed "MEDIA PLACEHOLDER: attach your MP4
@@ -8820,12 +8734,23 @@ html.dark .hero-copy-card:hover {
       var codeEl = btn.querySelector('.coupon-code');
       if (!codeEl) return;
       var code = codeEl.textContent.trim();
+      var revealKey = 'afmp:coupon-revealed:' + code;
+      try {
+        if (localStorage.getItem(revealKey) === 'true') btn.classList.add('copied');
+      } catch (error) {}
       /* the anchor needs a real `href`; `data-href` stays the declared source */
       var dest = btn.getAttribute('data-href');
       if (dest) { btn.setAttribute('href', dest); btn.setAttribute('target', '_top'); btn.setAttribute('rel', 'noopener'); }
       var busy = false, timer = null, navArmed = false;
       btn.addEventListener('click', function (e) {
-        btn.classList.add('copied');             // reveal the code first, on every path
+        btn.classList.add('copied');
+        try { localStorage.setItem(revealKey, 'true'); } catch (error) {}
+        document.querySelectorAll('.coupon-btn').forEach(function (couponBtn) {
+          var couponCode = couponBtn.querySelector('.coupon-code');
+          if (couponCode && couponCode.textContent.trim() === code) {
+            couponBtn.classList.add('copied');
+          }
+        });
         /* the retry click: refused once already, and this click carries a live
            activation, so hand it to the anchor. No preventDefault here — the default
            IS the fallback. */
@@ -10237,7 +10162,7 @@ html.dark .hero-copy-card:hover {
           applied on top as the last line of defence.
      ⛔ NOTHING HERE READS LAYOUT PER PARTICLE. The rectangles are measured once per
      BATCH (a coalesced rAF), then every per-node and per-pair test is arithmetic. */
-  var CLIP_SEL = 'video, iframe, .yt-frame, .gif-clip';
+  var CLIP_SEL = 'video, iframe:not(#productsFrame), .yt-frame, .gif-clip';
   /* the safe padding: a node sitting exactly on a clip's edge still reads as "behind
      it" once the 1px link stroke and the 1–3px node radius are drawn */
   var CLIP_PAD = 14;
@@ -11165,6 +11090,20 @@ html.dark .hero-copy-card:hover {
   /* expose the batched re-measure so the page's own carousels can ask for one */
   window.AFMP = window.AFMP || {};
   window.AFMP.scheduleRects = scheduleRects;
+
+  window.addEventListener('message', function (event) {
+    var frame = document.getElementById('productsFrame');
+    if (!frame || event.source !== frame.contentWindow ||
+        event.origin !== 'https://mr3dartist.github.io') return;
+    var data = event.data;
+    if (!data || data.type !== 'mr3d:pointer') return;
+    if (data.leave) { mouse.x = null; mouse.y = null; return; }
+    if (!Number.isFinite(data.x) || !Number.isFinite(data.y)) return;
+    var rect = frame.getBoundingClientRect();
+    if (data.x < 0 || data.y < 0 || data.x > frame.clientWidth || data.y > frame.clientHeight) return;
+    mouse.x = rect.left + frame.clientLeft + data.x;
+    mouse.y = rect.top + frame.clientTop + data.y;
+  });
 
   /* the cursor is tracked on the window: the canvas itself is `pointer-events:none` */
   window.addEventListener('mousemove', function (e) {
