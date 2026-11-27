@@ -2014,12 +2014,6 @@ a.coupon-btn:focus-visible { outline: 2px solid var(--color-accent); outline-off
 .special-offer .coupon-wrap { margin-top: 1.3rem; }
 .special-offer .coupon-btn { border-color: color-mix(in srgb, #0096ff 55%, transparent); }
 .special-offer .coupon-btn:hover { border-color: #0096ff; }
-/* The code is HIDDEN until the visitor clicks Copy, then revealed. It stays in the
-   DOM the whole time so the click can still copy its textContent (same idea as the
-   page's old `.pb-code-text { display:none }`). */
-/* the offer band's coupon behaves EXACTLY like the card's: the code stays hidden
-   until Copy is pressed (the click adds .copied in the page script), and the COPY
-   chip is azure. Same three rules, so the two offers cannot drift apart. */
 .special-offer .coupon-code, .offer-band .coupon-code { display: none; }
 .special-offer .coupon-btn.copied .coupon-code, .offer-band .coupon-btn.copied .coupon-code { display: inline-block; }
 .special-offer .coupon-copy, .offer-band .coupon-copy { background: #0096ff; color: #011a60; }
@@ -5783,10 +5777,10 @@ html.dark .hero-copy-card:hover {
     <div class="so-kicker">Special Offer</div>
 
     <div class="ob-copy">
-      <div class="so-title">Limited Time Discount</div>
+      <div class="so-title">37% Off</div>
       <div class="so-prices">
         <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
-        <span class="so-new" data-price="offer" data-fmt="usd">$69.3</span>
+        <span class="so-new" data-price="offer" data-fmt="usd">$62.37</span>
       </div>
     </div>
 
@@ -5804,14 +5798,14 @@ html.dark .hero-copy-card:hover {
            href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
            data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
            target="_top" rel="noopener"
-           aria-label="Copy the discount coupon code and open the store">
+           aria-label="Copy coupon afmpbf37 and open the store">
           <span class="coupon-label">Coupon</span>
-          <span class="coupon-code">afmp30</span>
+          <span class="coupon-code">afmpbf37</span>
           <span class="coupon-copy">Copy</span>
         </a>
         <p class="coupon-hint">Click to copy the code.</p>
       </div>
-      <div class="so-valid" data-text="offer-expiry">Valid until November 15th 2026</div>
+      <div class="so-valid" data-text="offer-expiry">Valid through December 2, 2026</div>
     </div>
 
     <!-- Right cell — the demo clip. This cell was deliberately EMPTY until now
@@ -7186,10 +7180,10 @@ html.dark .hero-copy-card:hover {
       <div class="so-kicker">Special Offer</div>
 
       <div class="ob-copy">
-        <div class="so-title">Limited Time Discount</div>
+        <div class="so-title">37% Off</div>
         <div class="so-prices">
           <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
-          <span class="so-new" data-price-src="offer" data-fmt="usd">$69.3</span>
+          <span class="so-new" data-price-src="offer" data-fmt="usd">$62.37</span>
         </div>
       </div>
 
@@ -7199,14 +7193,14 @@ html.dark .hero-copy-card:hover {
              href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
              data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
              target="_top" rel="noopener"
-             aria-label="Copy the discount coupon code and open the store">
+             aria-label="Copy coupon afmpbf37 and open the store">
             <span class="coupon-label">Coupon</span>
-            <span class="coupon-code">afmp30</span>
+            <span class="coupon-code">afmpbf37</span>
             <span class="coupon-copy">Copy</span>
           </a>
           <p class="coupon-hint">Click to copy the code.</p>
         </div>
-        <div class="so-valid" data-text-src="offer-expiry">Valid until November 15th 2026</div>
+        <div class="so-valid" data-text-src="offer-expiry">Valid through December 2, 2026</div>
       </div>
 
       <div class="ob-media">
@@ -8632,7 +8626,7 @@ html.dark .hero-copy-card:hover {
          2. reveal the code and copy it inside the live activation
             (`document.execCommand('copy')` first, then the async Clipboard API);
          3. only once the copy is CONFIRMED, show that it was copied and arm a
-            **2000 ms** timer;
+            **100 ms** timer;
          4. the timer performs the top-level move that `target="_top"` was always for.
        A click that fails to copy never arms the timer, so a failure cannot navigate.
      ⛔ THE DELAY COSTS THE ACTIVATION, AND THAT IS HANDLED RATHER THAN WISHED AWAY.
@@ -8673,7 +8667,7 @@ html.dark .hero-copy-card:hover {
        buyer has to be told something they cannot see for themselves, and it still never
        claims a copy happened — it names the code and asks for Ctrl+C.
        ⛔ WHAT DID **NOT** CHANGE, because none of it was ever the complaint: the
-       clipboard call, the 2000 ms delayed same-top-tab move, the duplicate-click
+       clipboard call, the 100 ms delayed same-top-tab move, the duplicate-click
        guards, and the retry (the control is still a real `<a target="_top">`, and after
        a refused move the next click is handed to it). */
     function failHint() {
@@ -8809,7 +8803,7 @@ html.dark .hero-copy-card:hover {
      any more, because "armed" now means the opposite of what it did:
        `busy`      a copy is in flight on the async path; a second click is ignored so
                    two clipboard writes cannot race;
-       `timer`     the move is scheduled; a second click inside the 2000 ms window is
+       `timer`     the move is scheduled; a second click inside the 100 ms window is
                    ignored, so there is exactly ONE navigation per copy. Without this a
                    fast double-click would arm two timers and navigate twice;
        `navArmed`  the move was attempted and evidently refused. The next click returns
@@ -8819,7 +8813,7 @@ html.dark .hero-copy-card:hover {
      ⛔ SO THE RETRY IS A REAL LINK ACTIVATION, NOT ANOTHER GUESS. That is what keeps
      the fallback on the SAME control instead of growing a second button, and it is why
      `navArmed` short-circuits BEFORE `preventDefault()` rather than after. */
-  var DELAY_MS = 2000;                           // owner: "after 2000 milliseconds"
+  var DELAY_MS = 100;
   var couponBtns = document.querySelectorAll('.coupon-btn');
   for (var cbi = 0; cbi < couponBtns.length; cbi++) {
     (function (btn) {
