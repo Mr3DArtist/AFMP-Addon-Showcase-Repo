@@ -5709,9 +5709,9 @@ html.dark .hero-copy-card:hover {
            href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
            data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
            target="_top" rel="noopener"
-           aria-label="Copy coupon afmpbf37 and open the store">
+           aria-label="Copy the discount coupon code and open the store">
           <span class="coupon-label">Coupon</span>
-          <span class="coupon-code">afmpbf37</span>
+          <span class="coupon-code">mr3dbf37</span>
           <span class="coupon-copy">Copy</span>
         </a>
         <p class="coupon-hint">Click to copy the code.</p>
@@ -7104,9 +7104,9 @@ html.dark .hero-copy-card:hover {
              href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
              data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
              target="_top" rel="noopener"
-             aria-label="Copy coupon afmpbf37 and open the store">
+             aria-label="Copy the discount coupon code and open the store">
             <span class="coupon-label">Coupon</span>
-            <span class="coupon-code">afmpbf37</span>
+            <span class="coupon-code">mr3dbf37</span>
             <span class="coupon-copy">Copy</span>
           </a>
           <p class="coupon-hint">Click to copy the code.</p>
@@ -8632,6 +8632,7 @@ html.dark .hero-copy-card:hover {
     function manualReveal() {
       var host = wrap || document.body;
       var inp = document.createElement('input');
+      inp.className = 'coupon-manual-code';
       inp.value = text;
       inp.setAttribute('readonly', '');
       inp.setAttribute('aria-label', 'Coupon code ' + text + ' — select and copy');
@@ -8729,28 +8730,59 @@ html.dark .hero-copy-card:hover {
      `navArmed` short-circuits BEFORE `preventDefault()` rather than after. */
   var DELAY_MS = 100;
   var couponBtns = document.querySelectorAll('.coupon-btn');
+  var revealDuration = 25000;
+  var revealKey = 'coupon:visible-until:' + location.pathname + ':' +
+    couponBtns[0].querySelector('.coupon-code').textContent.trim();
+  var visibleUntil = 0, revealTimer;
+  try { visibleUntil = Number(sessionStorage.getItem(revealKey)); } catch (error) {}
+
+  function syncCouponReveal() {
+    clearTimeout(revealTimer);
+    var remaining = visibleUntil - Date.now();
+    var visible = remaining > 0 && remaining <= revealDuration;
+    couponBtns.forEach(function (btn) {
+      btn.classList.toggle('copied', visible);
+      var code = btn.querySelector('.coupon-code').textContent.trim();
+      btn.setAttribute('aria-label', visible ? 'Copy coupon ' + code + ' and open the store' :
+        'Copy the discount coupon code and open the store');
+      if (visible) return;
+      btn.querySelector('.coupon-copy').textContent = 'Copy';
+      var wrap = btn.closest('.coupon-wrap');
+      var hint = wrap.querySelector('.coupon-hint');
+      if (hint && hint.classList.contains('is-status')) {
+        hint.textContent = 'Click to copy the code.';
+        hint.classList.remove('is-status');
+      }
+      wrap.querySelectorAll('.coupon-manual-code').forEach(function (input) { input.remove(); });
+    });
+    if (visible) {
+      revealTimer = setTimeout(syncCouponReveal, remaining);
+    } else {
+      visibleUntil = 0;
+      try { sessionStorage.removeItem(revealKey); } catch (error) {}
+    }
+  }
+
+  syncCouponReveal();
+  window.addEventListener('pageshow', syncCouponReveal);
+  document.addEventListener('visibilitychange', syncCouponReveal);
+
   for (var cbi = 0; cbi < couponBtns.length; cbi++) {
     (function (btn) {
       var codeEl = btn.querySelector('.coupon-code');
       if (!codeEl) return;
       var code = codeEl.textContent.trim();
-      var revealKey = 'afmp:coupon-revealed:' + code;
-      try {
-        if (localStorage.getItem(revealKey) === 'true') btn.classList.add('copied');
-      } catch (error) {}
-      /* the anchor needs a real `href`; `data-href` stays the declared source */
       var dest = btn.getAttribute('data-href');
       if (dest) { btn.setAttribute('href', dest); btn.setAttribute('target', '_top'); btn.setAttribute('rel', 'noopener'); }
+      var feedbackEl = btn.querySelector('.coupon-copy');
       var busy = false, timer = null, navArmed = false;
       btn.addEventListener('click', function (e) {
-        btn.classList.add('copied');
-        try { localStorage.setItem(revealKey, 'true'); } catch (error) {}
-        document.querySelectorAll('.coupon-btn').forEach(function (couponBtn) {
-          var couponCode = couponBtn.querySelector('.coupon-code');
-          if (couponCode && couponCode.textContent.trim() === code) {
-            couponBtn.classList.add('copied');
-          }
-        });
+        if (Date.now() >= visibleUntil) {
+          navArmed = false;
+          visibleUntil = Date.now() + revealDuration;
+          try { sessionStorage.setItem(revealKey, String(visibleUntil)); } catch (error) {}
+          syncCouponReveal();
+        }
         /* the retry click: refused once already, and this click carries a live
            activation, so hand it to the anchor. No preventDefault here — the default
            IS the fallback. */
@@ -8760,7 +8792,7 @@ html.dark .hero-copy-card:hover {
         e.preventDefault();
         if (busy || timer) return;               // duplicate click: ignored, see above
         busy = true;
-        var job = copyCoupon(code, btn, btn.querySelector('.coupon-copy'), true);
+        var job = copyCoupon(code, btn, feedbackEl, true);
         if (job.syncCopy()) { settle(true); return; }
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(code).then(function () { settle(true); },
@@ -8770,6 +8802,7 @@ html.dark .hero-copy-card:hover {
         }
         function settle(ok) {
           busy = false;
+          if (Date.now() >= visibleUntil) return;
           if (!ok) { job.done(false); job.manual(); return; }
           job.done(true);                        // reveals + labels the control "Copied"
           timer = setTimeout(function () {
