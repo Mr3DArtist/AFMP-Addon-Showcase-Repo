@@ -1997,7 +1997,8 @@ header.site-header {
 .coupon-btn:hover { transform: translateY(-2px); border-color: var(--color-accent); box-shadow: var(--shadow); }
 .coupon-label { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .coupon-code { font-family: 'Outfit', monospace; font-size: 1.15rem; font-weight: 800; letter-spacing: .08em; color: var(--color-tertiary); }
-.coupon-copy { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--color-accent); padding: .32rem .75rem; border-radius: 999px; }
+.coupon-copy { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--color-accent); padding: .22rem .75rem; border-radius: 999px; }
+.offer-band .coupon-checkout-note { grid-area: note; align-self: end; margin: 0 auto; padding: 0; width: max-content; max-width: 100%; color: var(--ink); font-size: .82rem; line-height: 1.2; text-align: center; }
 .coupon-hint { margin-top: .6rem; font-size: .78rem; color: var(--muted); }
 /* ⛔ THE COUPON CONTROL IS AN ANCHOR NOW, NOT A BUTTON — see the wiring script. It
    keeps `.coupon-btn` and every declaration above; all this adds is the two things an
@@ -2072,7 +2073,7 @@ a.coupon-btn:focus-visible { outline: 2px solid var(--color-accent); outline-off
      character. That is what broke the page at Superhive's 832px column, and the same bug
      bit once before on the phone. Both now read these variables. */
   --band-gutter: clamp(1rem, 3vw, 2.6rem);
-  --band-vpad: .5rem;
+  --band-vpad: .35rem;
   padding: var(--band-vpad) var(--band-gutter);
   border-radius: 20px;
   background:
@@ -2128,7 +2129,8 @@ a.coupon-btn:focus-visible { outline: 2px solid var(--color-accent); outline-off
      BELOW the kicker instead of in the band, leaving it measurably low (75px above the
      copy vs 47px below). It is absolutely positioned at the band's top instead, so it
      reserves no height at all and the copy sits genuinely top-to-bottom centred. */
-  grid-template-areas: "copy mid media";
+  grid-template-areas: "copy mid media" "copy note media";
+  grid-template-rows: 1fr auto;
   align-self: stretch;              /* fill the band's content box, not just shrink-wrap */
   /* ⛔ STRETCH, not center. With `center`, once the band reaches its `min-height: 200px`
      the single row is centred inside it instead of filling, so `align-self: end` on
@@ -2187,7 +2189,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
    and they keep matching if the expiry DATE ever changes length, which a hard-coded
    width would not. */
 .offer-band .ob-mid { grid-area: mid; display: grid; grid-template-columns: 1fr;
-  justify-items: stretch; gap: .35rem; }
+  justify-items: stretch; gap: .2rem; }
 /* the right cell: the demo clip (owner: "should fill the right side"). ⛔ NO background,
    border or shadow — "with transparent background", so there is no tile chrome behind it
    and the band's own gradient shows around it.
@@ -2269,7 +2271,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
      ⛔ The page-wide hover ring is switched off separately, below, because `.so-valid` is in
      the `ringOut` lists (~:3004) and would otherwise still grow an outline on hover. */
   border: 0 !important;
-  padding-top: calc(.35rem + .04em); padding-bottom: calc(.35rem - .04em);
+  padding-top: calc(.22rem + .04em); padding-bottom: calc(.22rem - .04em);
   /* ⛔ was inheriting `text-align: start` from .ob-mid, so this pill's text hugged
      its left edge while the hint above it was centred — the pill and the hint are the
      same 229px width, so the two texts did not line up (owner: "properly align these"). */
@@ -2284,7 +2286,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
    `display:flex` (not the base inline-flex) + justify-content:center keeps COUPON/COPY
    centred in the now-wider button. */
 .offer-band .coupon-btn { position: relative; overflow: hidden; display: flex; justify-content: center;
-  width: 100%; padding: .35rem 1.4rem; border-color: color-mix(in srgb, #0096ff 55%, transparent); }
+  width: 100%; padding: .25rem 1.4rem; border-color: color-mix(in srgb, #0096ff 55%, transparent); }
 .offer-band .coupon-btn:hover { border-color: #0096ff; }
 /* ⛔ `letter-spacing` adds a space AFTER the last glyph, so a box that is centred by
    LAYOUT still shows its INK left of centre — by exactly half the letter-spacing.
@@ -2304,7 +2306,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
      ⛔ Padding pulled in HARD at phone widths (owner: "make the banner work with
      phone aspect ratio ... by reduceing inside padding"). 1.7rem of vertical padding
      on a 390px screen is most of a text line, and it is paid TWICE — top and bottom. */
-  .offer-band { --band-gutter: .7rem; --band-vpad: .9rem; }
+  .offer-band { --band-gutter: .7rem; --band-vpad: .6rem; }
   /* ⛔ The three-column split is NOT collapsed here any more. Collapsing at 900px threw
      the owner's layout away on an ordinary laptop-width window — "i don't want this to
      happen it should stay where i ask you to put it". Only the nowrap guards are
@@ -2320,7 +2322,8 @@ html.dark .offer-band .so-kicker { color: #fff; }
 @media (max-width: 640px) {
   .offer-band .ob-inner {
     grid-template-columns: 1fr;
-    grid-template-areas: "kick" "copy" "mid" "media";
+    grid-template-areas: "kick" "copy" "mid" "media" "note";
+    grid-template-rows: auto;
     justify-items: center;
     text-align: center;
     row-gap: .45rem;
@@ -2341,7 +2344,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
   /* margin-right: 0 only — the stacked column centres the clip, so there is no corner to
      reach across for. The bottom offset needs no override any more: it reads
      --band-vpad, which is already .9rem at this width. */
-  .offer-band .ob-media { justify-self: center; margin-right: 0; }
+  .offer-band .ob-media { justify-self: center; margin: 0; }
 }
 
 /* Alpha release promo ticket */
@@ -5718,6 +5721,7 @@ html.dark .hero-copy-card:hover {
       </div>
       <div class="so-valid" data-text="offer-expiry">Valid through December 2, 2026</div>
     </div>
+    <p class="coupon-checkout-note">Coupons work during the sale.<br>Click <strong>Copy</strong>, then paste in the checkout box.</p>
 
     <!-- Right cell — the demo clip. This cell was deliberately EMPTY until now
          ("keep the right side empty"); it holds the clip instead. -->
@@ -7113,6 +7117,7 @@ html.dark .hero-copy-card:hover {
         </div>
         <div class="so-valid" data-text-src="offer-expiry">Valid through December 2, 2026</div>
       </div>
+      <p class="coupon-checkout-note">Coupons work during the sale.<br>Click <strong>Copy</strong>, then paste in the checkout box.</p>
 
       <div class="ob-media">
         <!-- Same file, same URL, replaced in place — the ?v= token carries the version
