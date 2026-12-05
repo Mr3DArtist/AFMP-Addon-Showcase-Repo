@@ -14253,28 +14253,8 @@ html.embedded-page * {
 <style id="iframe-no-scroll">
 html.embedded-page, html.embedded-page body {
   overflow: clip !important;
-  overscroll-behavior: none !important;
+  overscroll-behavior: auto !important;
 }
 </style>
-<script id="iframe-scroll-lock">
-(function () {
-  if (window.self === window.top) return;
-  document.documentElement.classList.add('embedded-page');
-  function cancel(event) {
-    if (event.cancelable) event.preventDefault();
-  }
-  window.addEventListener('wheel', cancel, { passive: false, capture: true });
-  window.addEventListener('touchmove', cancel, { passive: false, capture: true });
-  window.addEventListener('keydown', function (event) {
-    var target = event.target;
-    if (target && target.closest && target.closest('input,textarea,select,[contenteditable="true"]')) return;
-    if (['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].indexOf(event.key) !== -1) {
-      if (target && target.closest && target.closest('button,a[href]') &&
-          [' ','ArrowUp','ArrowDown','Home','End'].indexOf(event.key) !== -1) return;
-      cancel(event);
-    }
-  }, true);
-})();
-</script>
 </body>
 </html>
