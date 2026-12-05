@@ -2,6 +2,8 @@
 <html lang="en" class="dark" data-embed-parent-origin="">
 <head>
 <meta charset="UTF-8" />
+<!-- Edit the expiry badge text here. -->
+<meta name="offer-expiry" content="Valid through December 6, 2026" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Auto Face MoCap Pro, Facial Motion Capture for Blender</title>
 <meta name="description" content="Auto Face MoCap Pro turns any webcam or video clip into clean, production ready facial animation for Blender. Auto maps to Rigify, ARP and custom face rigs in minutes." />
@@ -1995,6 +1997,22 @@ header.site-header {
   transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
 }
 .coupon-btn:hover { transform: translateY(-2px); border-color: var(--color-accent); box-shadow: var(--shadow); }
+@keyframes couponSpotlight {
+  0%, 48%, 100% { scale: 1; translate: 0 0; box-shadow: inset 0 0 0 100px transparent, 0 0 0 0 transparent; }
+  16%, 24% { scale: 1.045; translate: 0 -2px; box-shadow: inset 0 0 0 100px rgba(0,123,219,.60), 0 0 0 3px #42ceff, 0 0 20px rgba(34,163,255,.75); }
+  40% { scale: 1; translate: 0 0; box-shadow: inset 0 0 0 100px transparent, 0 0 0 9px rgba(66,206,255,0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .offer-band .coupon-wrap > a.coupon-btn { animation: couponSpotlight 2.5s ease-in-out infinite; }
+}
+.mocap-text-link { color: inherit; text-decoration: inherit; }
+a[href^="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"] { text-decoration: none !important; }
+.mocap-divider-link { position: absolute; top: 0; left: 4%; width: 92%; height: 1.5rem; transform: translateY(-50%); z-index: 4; }
+.sub-divider > .mocap-divider-link { left: 0; width: 100%; }
+.clip-product-link { position: absolute; inset: 0; z-index: 1; cursor: pointer; }
+.clip-product-link:focus-visible { outline: 3px solid #42ceff; outline-offset: -4px; }
+.clip-store-caption { display: inline-block; margin: .4rem 0; }
+.coupon-discount { font-weight: 800; color: var(--ink); white-space: nowrap; }
 .coupon-label { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .coupon-code { font-family: 'Outfit', monospace; font-size: 1.15rem; font-weight: 800; letter-spacing: .08em; color: var(--color-tertiary); }
 .coupon-copy { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--color-accent); padding: .22rem .75rem; border-radius: 999px; }
@@ -2173,6 +2191,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
    "centred" they then asked for was TOP-AND-BOTTOM, i.e. vertical, which is done on
    .ob-inner below. A first pass read it as horizontal and centred both lines on a
    shared centreline; that was reverted. */
+.offer-band a.ob-copy, .offer-band a.ob-media { color: inherit; text-decoration: none; }
 .offer-band .ob-copy { grid-area: copy; min-width: 0; text-align: left;
   /* nudged in off the band's own padding (owner: "move this a bit in" — the
      'Limited Time Discount' / struck-price pair block). ⛔ The two figures are
@@ -2285,7 +2304,7 @@ html.dark .offer-band .so-kicker { color: #fff; }
 /* width:100% so the button's outline = the column = the "Valid until" pill's outline.
    `display:flex` (not the base inline-flex) + justify-content:center keeps COUPON/COPY
    centred in the now-wider button. */
-.offer-band .coupon-btn { position: relative; overflow: hidden; display: flex; justify-content: center;
+.offer-band .coupon-btn { position: relative; overflow: hidden; display: flex; justify-content: center; flex-wrap: wrap; row-gap: .15rem;
   width: 100%; padding: .25rem 1.4rem; border-color: color-mix(in srgb, #0096ff 55%, transparent); }
 .offer-band .coupon-btn:hover { border-color: #0096ff; }
 /* ⛔ `letter-spacing` adds a space AFTER the last glyph, so a box that is centred by
@@ -5522,6 +5541,18 @@ html.dark .hero-copy-card:hover {
   });
 })();
 </script>
+<script>
+if (window.self !== window.top) document.documentElement.classList.add('embedded-page');
+</script>
+<style>
+/* Keep the iframe canvas clear and paint the dark background on the body. */
+html.embedded-page {
+  background: linear-gradient(transparent, transparent);
+  color-scheme: light dark;
+  clip-path: inset(0 round 32px 32px 0 0);
+}
+html.embedded-page body { color-scheme: dark; }
+</style>
 </head>
 <body>
 <!-- ============================================================ -->
@@ -5584,7 +5615,7 @@ html.dark .hero-copy-card:hover {
            ⚠ `aria-label="Auto Face MoCap Pro home"` still says "home" and is left
            exactly as it was — the owner scoped this to the link. It now announces a
            destination the link no longer has; dropping " home" is a one-word edit. -->
-      <a class="brand" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_blank" rel="noopener noreferrer" aria-label="Auto Face MoCap Pro home">
+      <a class="brand" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="Auto Face MoCap Pro home">
         <span class="brand-mark">
           <img src="https://mr3dpageclips.carrd.co/assets/images/image11.png?v=9efd0633" alt="Auto Face MoCap Pro logo" style="width:auto;height:auto;max-width:44px;max-height:44px;object-fit:contain;display:block;" />
         </span>
@@ -5646,16 +5677,16 @@ html.dark .hero-copy-card:hover {
 <!-- because the scrollspy highlights left-to-right as you descend.  -->
 <!-- ============================================================ -->
 <nav class="quick-nav" aria-label="Jump to a section">
-  <a href="#workflow">Workflow</a>
-  <a href="#features">Features</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#workflow" data-section="workflow" target="_top">Workflow</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#features" data-section="features" target="_top">Features</a>
   <!-- ⛔ DOCUMENT ORDER matters here: the scrollspy walks the list left-to-right as you
        descend, so this pill sits above Support because the section does. -->
-  <a href="#shapekeys">Shapekeys</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#shapekeys" data-section="shapekeys" target="_top">Shapekeys</a>
   <!-- the Human Generator card inside #shapekeys — it sits after Shapekeys for the same reason -->
-  <a href="#character">Character</a>
-  <a href="#showcase">Support</a>
-  <a href="#pricing">Pricing</a>
-  <a href="#howto">How to</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#character" data-section="character" target="_top">Character</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#showcase" data-section="showcase" target="_top">Support</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#pricing" data-section="pricing" target="_top">Pricing</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#howto" data-section="howto" target="_top">How to</a>
 </nav>
 
 <main id="top">
@@ -5690,13 +5721,13 @@ html.dark .hero-copy-card:hover {
          order so the reading order still makes sense with styles off. -->
     <div class="so-kicker">Special Offer</div>
 
-    <div class="ob-copy">
-      <div class="so-title">37% Off</div>
+    <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+      <div class="so-title">Limited Time OFFER</div>
       <div class="so-prices">
         <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
-        <span class="so-new" data-price="offer" data-fmt="usd">$62.37</span>
+        <span class="so-new" data-price="offer" data-fmt="usd">$64.35</span>
       </div>
-    </div>
+    </a>
 
     <div class="ob-mid">
       <div class="coupon-wrap">
@@ -5710,22 +5741,23 @@ html.dark .hero-copy-card:hover {
              synchronous copy succeeds, so this navigation rides the same click. -->
         <a class="coupon-btn" id="couponBtnBand"
            href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
-           data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
+           data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
            target="_top" rel="noopener"
-           aria-label="Copy the discount coupon code and open the store">
+           aria-label="Copy the 35% off coupon code and open the store">
+          <span class="coupon-discount">35% Off</span>
           <span class="coupon-label">Coupon</span>
           <span class="coupon-code">mr3dbf37</span>
           <span class="coupon-copy">Copy</span>
         </a>
         <p class="coupon-hint">Click to copy the code.</p>
       </div>
-      <div class="so-valid" data-text="offer-expiry">Valid through December 2, 2026</div>
+      <div class="so-valid" data-offer-expiry></div>
     </div>
-    <p class="coupon-checkout-note">Coupons work during the sale.<br>Click <strong>Copy</strong>, then paste in the checkout box.</p>
+    <p class="coupon-checkout-note">Click <strong>Copy</strong>, then paste in the checkout box.</p>
 
     <!-- Right cell — the demo clip. This cell was deliberately EMPTY until now
          ("keep the right side empty"); it holds the clip instead. -->
-    <div class="ob-media">
+    <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
       <!-- An <img>, not a <video>: the clip is an alpha-carrying animated GIF (453x391,
            the box's own 453/391), so it loops by itself with no player. Being an <img> also
            makes it invisible to the clip-bar builder, which only walks <video> elements,
@@ -5735,7 +5767,7 @@ html.dark .hero-copy-card:hover {
            cache — it is the FILE's ETag, refreshed by /updateclips (see _updateclips.py). -->
       <img src="https://mr3dpageclips.carrd.co/assets/images/image18.gif?v=110e3b49"
            alt="Auto Face MoCap Pro demo clip" width="453" height="391" />
-    </div>
+    </a>
   </div>
 </section>
 
@@ -5831,6 +5863,7 @@ html.dark .hero-copy-card:hover {
            in one afternoon; never delete this .hero-side div, only its src changes. -->
       <div class="quickfog-outer hero-side reveal">
         <video muted loop playsinline data-autoplay data-no-clip-bar src="https://mr3dpageclips.carrd.co/assets/videos/video52.mp4?v=60f93278" aria-label="Demo clip (left)"></video>
+        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
       </div>
       <div class="hero-center">
         <div class="quickfog-outer hero-copy-card">
@@ -5855,9 +5888,10 @@ html.dark .hero-copy-card:hover {
               allowfullscreen></iframe>
           </div>
         </div>
+        <a class="clip-store-caption" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener">View Auto Face MoCap Pro on Superhive</a>
 
         <div class="hero-cta">
-          <a class="btn btn-primary" id="get-now-pricing" href="#pricing">
+          <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
             Get Now
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -5879,6 +5913,7 @@ html.dark .hero-copy-card:hover {
            ⛔ The CARD is the invariant, the clip is not — do not delete this .hero-side. -->
       <div class="quickfog-outer hero-side reveal">
         <video muted loop playsinline data-autoplay data-no-clip-bar src="https://mr3dpageclips.carrd.co/assets/videos/video51.mp4?v=48c2e3cf" aria-label="Demo clip (right)"></video>
+        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
       </div>
     </div>
 
@@ -5939,6 +5974,7 @@ html.dark .hero-copy-card:hover {
            assets/videos/hero-demo.mp4, which was never added). Swap the src to use
            a local file instead. -->
       <video muted loop playsinline data-autoplay aria-label="Auto Face MoCap Pro demo preview" src="https://mr3dpageclips.carrd.co/assets/videos/video44.mp4?v=b6fce8a5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+      <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
       <div class="grid-lines"></div>
       <!-- the progress bar is injected by the page script, for this clip and every
            other <video> on the page (see "Clip progress bars" in the CSS) -->
@@ -6235,8 +6271,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Video to character preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Video to character preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video54.mp4?v=18e0faa3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Video to Character</span>
         </div>
       </div>
@@ -6275,13 +6312,15 @@ html.dark .hero-copy-card:hover {
         <!-- the clip from the removed "Easy to Use Addon UI" row — no media tag: the owner had
              its "Rig Mapping" badge removed (it labelled a row that no longer exists). 16:9, so
              it is uncropped at whatever size it is given. -->
-        <div class="feature-media" role="img" aria-label="Rig mapping preview" style="flex:0 1 70%;width:70%;min-width:0;margin:0;">
+        <div class="feature-media" role="group" aria-label="Rig mapping preview" style="flex:0 1 70%;width:70%;min-width:0;margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video37.mp4?v=4b53155c" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
         </div>
         <!-- The Final Take clip, moved out of its own row. Its cell is the clip's own portrait
              shape, so it fills it: no letterbox bands and still never cropped. -->
-        <div class="feature-media" role="img" aria-label="Finished performance preview" style="flex:0 1 30%;width:30%;min-width:0;margin:0;aspect-ratio:464/832">
+        <div class="feature-media" role="group" aria-label="Finished performance preview" style="flex:0 1 30%;width:30%;min-width:0;margin:0;aspect-ratio:464/832">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video42.mp4?v=2ac0643f" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Final Take</span>
         </div>
       </div>
@@ -6300,8 +6339,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="ARKit shape keys preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="ARKit shape keys preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video41.mp4?v=2983c6a1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">ARKit Shape Keys</span>
         </div>
       </div>
@@ -6319,8 +6359,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Side by side preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Side by side preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video38.mp4?v=9bc7cfe1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Side by Side</span>
         </div>
       </div>
@@ -6373,8 +6414,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Character type popup preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Character type popup preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video56.mp4?v=ddcb36f9" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Character Type</span>
         </div>
       </div>
@@ -6393,8 +6435,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Register character preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Register character preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video39.mp4?v=91e84c89" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Register Character</span>
         </div>
       </div>
@@ -6412,8 +6455,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Lipsync preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Lipsync preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video43.mp4?v=49f0fe46" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Lipsync</span>
         </div>
       </div>
@@ -6432,8 +6476,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Tracking preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Tracking preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video40.mp4?v=7fad27eb" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Tracking</span>
         </div>
       </div>
@@ -6461,10 +6506,11 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Facial tuning preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Facial tuning preview" style="margin:0;">
           <!-- The owner swaps this clip; the ?v= token is what stops carrd's 7-day cache
                (and its edge copy) pinning the old one — same reason the hero rails carry it. -->
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video50.mp4?v=b63d3f92" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Facial Tuning</span>
         </div>
       </div>
@@ -6488,7 +6534,7 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Driver baking preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Driver baking preview" style="margin:0;">
           <!-- clip swapped on the owner's word (2026-10-01: "now add this clip on the card below
                it …/video53.mp4"). Was `assets/videos/driver-baking.mp4` — one of the five local
                files that never existed, so this card had always been a blank box.
@@ -6499,6 +6545,7 @@ html.dark .hero-copy-card:hover {
                The ?v= token is the file's ETag (refreshed by /updateclips) — the CDN's 7-day
                cache would otherwise pin the old bytes for a week. -->
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video53.mp4?v=8ba541a2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Layered Mocaps</span>
         </div>
       </div>
@@ -6520,8 +6567,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Live preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Live preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/live-preview.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Live Preview</span>
         </div>
       </div>
@@ -6540,8 +6588,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Export preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Export preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/export.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Export</span>
         </div>
       </div>
@@ -6565,8 +6614,9 @@ html.dark .hero-copy-card:hover {
             </p>
           </div>
         </div>
-        <div class="feature-media" role="img" aria-label="Expression presets preview" style="margin:0;">
+        <div class="feature-media" role="group" aria-label="Expression presets preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/presets.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Presets</span>
         </div>
       </div>
@@ -6959,7 +7009,7 @@ html.dark .hero-copy-card:hover {
              ⛔ STYLING IS UNCHANGED: same `.btn.btn-primary`, so padding, radius,
              weight, the `margin-top: auto` pin and the hover lift are the shared rules'.
              The label IS the accessible name; no `aria-label` restates or replaces it. -->
-        <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321" target="_blank" rel="noopener noreferrer">Get Personal</a>
+        <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">Get Personal</a>
       </div>
 
       <!-- Commercial — one seat, commercial licence -->
@@ -6973,7 +7023,7 @@ html.dark .hero-copy-card:hover {
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Individual</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
         </ul>
-        <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23322" target="_blank" rel="noopener noreferrer">Get Commercial</a>
+        <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">Get Commercial</a>
       </div>
 
       <!-- Commercial Team — row 1, column 3 — tier accent: violet -->
@@ -6993,7 +7043,7 @@ html.dark .hero-copy-card:hover {
              already the whole accessible name, so the glyph must not repeat it into the
              reading order. Same 24-unit stroke idiom the hero's "Get Now" arrow uses,
              at the same 16px. -->
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23747" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           Get Team
         </a>
@@ -7013,7 +7063,7 @@ html.dark .hero-copy-card:hover {
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>For Studio</li>
         </ul>
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23748" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
           Get Studio
         </a>
@@ -7033,7 +7083,7 @@ html.dark .hero-copy-card:hover {
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>For Studio</li>
         </ul>
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23749" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
           Get Bigger Studio
         </a>
@@ -7094,37 +7144,38 @@ html.dark .hero-copy-card:hover {
     <div class="ob-inner">
       <div class="so-kicker">Special Offer</div>
 
-      <div class="ob-copy">
-        <div class="so-title">37% Off</div>
+      <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+        <div class="so-title">Limited Time OFFER</div>
         <div class="so-prices">
           <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
-          <span class="so-new" data-price-src="offer" data-fmt="usd">$62.37</span>
+          <span class="so-new" data-price-src="offer" data-fmt="usd">$64.35</span>
         </div>
-      </div>
+      </a>
 
       <div class="ob-mid">
         <div class="coupon-wrap">
           <a class="coupon-btn" id="couponBtnPricing"
              href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
-             data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
+             data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
              target="_top" rel="noopener"
-             aria-label="Copy the discount coupon code and open the store">
+             aria-label="Copy the 35% off coupon code and open the store">
+            <span class="coupon-discount">35% Off</span>
             <span class="coupon-label">Coupon</span>
             <span class="coupon-code">mr3dbf37</span>
             <span class="coupon-copy">Copy</span>
           </a>
           <p class="coupon-hint">Click to copy the code.</p>
         </div>
-        <div class="so-valid" data-text-src="offer-expiry">Valid through December 2, 2026</div>
+        <div class="so-valid" data-offer-expiry></div>
       </div>
-      <p class="coupon-checkout-note">Coupons work during the sale.<br>Click <strong>Copy</strong>, then paste in the checkout box.</p>
+      <p class="coupon-checkout-note">Click <strong>Copy</strong>, then paste in the checkout box.</p>
 
-      <div class="ob-media">
+      <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
         <!-- Same file, same URL, replaced in place — the ?v= token carries the version
              (see _updateclips.py / the /updateclips command). -->
         <img src="https://mr3dpageclips.carrd.co/assets/images/image18.gif?v=110e3b49"
              alt="Auto Face MoCap Pro demo clip" width="453" height="391" />
-      </div>
+      </a>
     </div>
   </section>
 </section>
@@ -7159,6 +7210,7 @@ html.dark .hero-copy-card:hover {
           allowfullscreen
           style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;margin-top:1.25rem;"
         ></iframe>
+        <a class="clip-store-caption" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener">View Auto Face MoCap Pro on Superhive</a>
       </div>
     </div>
     <div class="support-grid" hidden style="display:none!important;">
@@ -7316,6 +7368,18 @@ html.dark .hero-copy-card:hover {
      absolute clips), so an element with no source occupies exactly the box it occupied
      with one — there is no reflow when the url is handed back. */
   (function deferBelowFoldMedia() {
+    var clipKey = 'ready-clips:' + location.pathname;
+    var ready = new Set();
+    try { ready = new Set(JSON.parse(sessionStorage.getItem(clipKey) || '[]')); } catch (_) {}
+    function remember(video) {
+      var url = video.currentSrc;
+      if (!url || ready.has(url)) return;
+      ready.add(url);
+      try { sessionStorage.setItem(clipKey, JSON.stringify(Array.from(ready))); } catch (_) {}
+    }
+    document.addEventListener('loadeddata', function (event) {
+      if (event.target.tagName === 'VIDEO') remember(event.target);
+    }, true);
     var EAGER_PX = 2200;                 // the document's first screenful and a bit
     var y = window.scrollY || 0;
     var eager = Math.max(EAGER_PX, y + 1200);
@@ -7323,6 +7387,14 @@ html.dark .hero-copy-card:hover {
     try { els = document.querySelectorAll('img[src], video[src]'); } catch (e) { return; }
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
+      if (el.tagName === 'VIDEO') {
+        if (el.readyState >= 2) remember(el);
+        if (ready.has(el.src)) {
+          el.setAttribute('data-clip-warm', '');
+          el.preload = 'auto';
+          continue;
+        }
+      }
       if (el.hasAttribute('data-eager')) continue;
       if (el.closest && el.closest('.brand-stroke-stage, .hero-media, .hero-video-card, header.site-header')) continue;
       var s = el.getAttribute('src');
@@ -7389,9 +7461,9 @@ html.dark .hero-copy-card:hover {
 
   var quickNav = document.querySelector('.quick-nav');
   if (quickNav) {
-    var quickLinks = Array.prototype.slice.call(quickNav.querySelectorAll('a[href^="#"]'));
+    var quickLinks = Array.prototype.slice.call(quickNav.querySelectorAll('a[data-section]'));
     var quickTargets = quickLinks.map(function (a) {
-      return document.querySelector(a.getAttribute('href'));
+      return document.getElementById(a.dataset.section);
     });
     var syncQuickNav = function () {
       // Probe just below the pinned header + nav, so a section counts as "in view"
@@ -7415,26 +7487,27 @@ html.dark .hero-copy-card:hover {
     window.addEventListener('resize', syncQuickNav);
     syncQuickNav();
 
-    /* A plain #fragment link scrolls THIS document's own viewport. When the page is
-       EMBEDDED (owner: "the quick nav is not working when embeding on superhive's
-       product page") and the host sizes the iframe to the full content height — which
-       is how store embeds are normally built — there is nothing left inside the frame
-       to scroll, so a click silently does NOTHING.
-       scrollIntoView() is a different operation: it walks UP through every scrollable
-       ancestor, so the host document moves when the frame cannot. The sticky-header
-       offset is already covered by the existing `scroll-margin-top: 157px` on the
-       sections, which scrollIntoView honours — so on a normal page the destination is
-       identical to the plain anchor. */
-    quickLinks.forEach(function (a, i) {
-      a.addEventListener('click', function (e) {
-        var t = quickTargets[i];
-        if (!t || typeof t.scrollIntoView !== 'function') return;   // let the browser try
-        e.preventDefault();
-        var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        t.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
-        // keep the URL hash, but without a second competing navigation
-        if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+    var pendingKey = 'mocap:section-jump';
+    function scrollToSection(id) {
+      var index = quickLinks.findIndex(function (link) { return link.dataset.section === id; });
+      if (quickTargets[index]) quickTargets[index].scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+    quickLinks.forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        try { sessionStorage.setItem(pendingKey, JSON.stringify([link.dataset.section, Date.now()])); } catch (_) {}
+        if (window !== window.top) scrollToSection(link.dataset.section);
       });
+    });
+    window.addEventListener('pageshow', function (event) {
+      if (event.persisted) return;
+      var id = location.hash.slice(1);
+      try {
+        var pending = JSON.parse(sessionStorage.getItem(pendingKey));
+        sessionStorage.removeItem(pendingKey);
+        if (!id && window !== window.top && pending && Date.now() - pending[1] < 60000) id = pending[0];
+      } catch (_) {}
+      if (id) requestAnimationFrame(function () { scrollToSection(id); });
     });
   }
 
@@ -7662,45 +7735,6 @@ html.dark .hero-copy-card:hover {
     gRenderDots();
     gUpdateDots();
   });
-
-  /* ---------- Fresh clip URLs — the per-load token OPT-IN ----------
-     ⛔ CURRENTLY UNUSED — no element on the page carries `data-fresh` any more (removed
-     2026-10-01 on the owner's word: "then remove it"). The page now relies on the `?v=`
-     token in each carrd URL, which is the FILE's own ETag, refreshed by the /updateclips
-     command (_updateclips.py). The mechanism is kept because it is the only way to make an
-     element update with NO action at all — but read the price below before re-arming it.
-
-     Why it exists: carrd serves every asset with `Cache-Control: public, max-age=604800`
-     (SEVEN DAYS), so a clip REPLACED at the same URL stays frozen for a week — its ETag
-     does change, but inside max-age it is never consulted, and the page cannot look it up
-     (the CDN sends no CORS header).
-     ⛔⛔ The stale copy sits at CLOUDFLARE'S EDGE, not just in the browser — measured
-     2026-10-01 on the banner GIF after the owner replaced it: the bare URL answered
-     `cf-cache-status: HIT, Age: 141326` (39 h) with the OLD 2,511,388-byte file, while a
-     cache-busted URL returned the NEW 2,391,940-byte one. A hard refresh cannot clear that,
-     and a first-time visitor sees the old file too.
-     So a `data-fresh` element gets a per-load token instead: a NEW url every load, which
-     forces BOTH the browser and the edge to fetch whatever the link serves right now.
-     ⚠ ⚠ ⚠ THE PRICE IS A RE-DOWNLOAD ON EVERY LOAD. It was on the 5 swapped clips plus the
-     banner GIF = ~12.6 MB per visit; that is exactly why it was dropped. Only re-arm it on a
-     SMALL decorative loop, and measure the file size first. And it is pointless alongside a
-     `?v=` token — the per-load `t=` changes every time, so the cache key is new regardless
-     and the `v=` does nothing.
-     ⛔ <img> as well as <video>: an image needs no .load() — assigning src is enough
-     (and load() is not a function on an <img>). */
-  (function freshClipSrcs() {
-    var t = Date.now();
-    var els = document.querySelectorAll('video[data-fresh], img[data-fresh]');
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      var s = el.getAttribute('src');
-      if (!s) continue;
-      // keep a real query string (carrd's own ?v=...), replace a token from a previous run
-      var base = s.replace(/([?&])t=\d+&?/, '$1').replace(/[?&]$/, '');
-      el.setAttribute('src', base + (base.indexOf('?') < 0 ? '?' : '&') + 't=' + t);
-      if (el.tagName === 'VIDEO') { try { el.load(); } catch (e) {} }
-    }
-  })();
 
   /* ---------- Clip progress bars — every <video> on the page ----------
      Injects a bar into each video's parent and drives it from that video's own
@@ -8137,7 +8171,7 @@ html.dark .hero-copy-card:hover {
       });
     }
     heroBox.addEventListener('click', function (e) {
-      if (heroBtn && (e.target === heroBtn || heroBtn.contains(e.target))) return;
+      if (e.target.closest('a, button')) return;
       heroToggle();
     });
     heroSetState();
@@ -8688,6 +8722,11 @@ html.dark .hero-copy-card:hover {
     var n = parseFloat(m[0].replace(/,/g, ''));
     return isNaN(n) ? null : n;
   }
+  var expiryText = document.querySelector('meta[name="offer-expiry"]').content;
+  document.querySelectorAll('[data-offer-expiry]').forEach(function (badge) {
+    badge.textContent = expiryText;
+  });
+
   (function linkPrices() {
     var value = {}, i, srcs = document.querySelectorAll('[data-price-src]');
     for (i = 0; i < srcs.length; i++) {
@@ -8748,8 +8787,8 @@ html.dark .hero-copy-card:hover {
     couponBtns.forEach(function (btn) {
       btn.classList.toggle('copied', visible);
       var code = btn.querySelector('.coupon-code').textContent.trim();
-      btn.setAttribute('aria-label', visible ? 'Copy coupon ' + code + ' and open the store' :
-        'Copy the discount coupon code and open the store');
+      btn.setAttribute('aria-label', visible ? 'Copy the 35% off coupon ' + code + ' and open the store' :
+        'Copy the 35% off coupon code and open the store');
       if (visible) return;
       btn.querySelector('.coupon-copy').textContent = 'Copy';
       var wrap = btn.closest('.coupon-wrap');
@@ -9110,7 +9149,7 @@ html.dark .hero-copy-card:hover {
       v.removeAttribute('autoplay');
       v.__afmpAutoplay = true;
       v.__afmpUserPaused = false;
-      if (v.preload === 'auto') { try { v.preload = 'metadata'; } catch (e) {} }
+      if (v.preload === 'auto' && !v.hasAttribute('data-clip-warm')) { try { v.preload = 'metadata'; } catch (e) {} }
       /* ⛔ the guard runs for EVERY start, whoever asked for it — see guardPlay() */
       v.addEventListener('play', function () { guardPlay(this); }, false);
       (function (vid) {
@@ -11386,13 +11425,13 @@ header.site-header .brand-stroke-header {white-space:nowrap;}
 header.site-header .brand-stroke-header .brand-title-text {font-size:inherit;font-weight:800;line-height:1;letter-spacing:inherit;filter:none;color:#f2f7fd;}
 header.site-header .brand-stroke-header .brand-title-grad {background-image:var(--brand-grad);-webkit-text-fill-color:transparent;background-clip:text;-webkit-background-clip:text;}
 
-.quick-nav a[href="#workflow"] {--nav-accent:#62b9ff;}
-.quick-nav a[href="#features"] {--nav-accent:#54d5df;}
-.quick-nav a[href="#shapekeys"] {--nav-accent:#b5a0ff;}
-.quick-nav a[href="#character"] {--nav-accent:#f0a4ce;}
-.quick-nav a[href="#showcase"] {--nav-accent:#75d8ac;}
-.quick-nav a[href="#pricing"] {--nav-accent:#f3c477;}
-.quick-nav a[href="#howto"] {--nav-accent:#a9d78d;}
+.quick-nav a[data-section="workflow"] {--nav-accent:#62b9ff;}
+.quick-nav a[data-section="features"] {--nav-accent:#54d5df;}
+.quick-nav a[data-section="shapekeys"] {--nav-accent:#b5a0ff;}
+.quick-nav a[data-section="character"] {--nav-accent:#f0a4ce;}
+.quick-nav a[data-section="showcase"] {--nav-accent:#75d8ac;}
+.quick-nav a[data-section="pricing"] {--nav-accent:#f3c477;}
+.quick-nav a[data-section="howto"] {--nav-accent:#a9d78d;}
 .quick-nav a {color:var(--nav-accent)!important;border-color:color-mix(in srgb,var(--nav-accent) 60%,transparent)!important;background:color-mix(in srgb,var(--nav-accent) 9%,rgba(0,0,0,.3))!important;--ring:var(--nav-accent);outline-color:color-mix(in srgb,var(--nav-accent) 35%,transparent);}
 .quick-nav a:hover,.quick-nav a.active,.quick-nav a[aria-current] {border-color:var(--nav-accent)!important;background:color-mix(in srgb,var(--nav-accent) 20%,#071421)!important;color:#f5faff!important;}
 .quick-nav a:focus-visible {outline:2px solid var(--nav-accent)!important;outline-offset:3px;animation:none;}
@@ -13070,15 +13109,6 @@ html .support-card .support-link::before,html .support-card .support-link::after
 </style>
 <script>
 (function () {
-  var getNow = document.getElementById('get-now-pricing');
-  if (getNow) getNow.addEventListener('click', function (event) {
-    var cards = document.querySelector('#pricing .pricing-grid');
-    if (!cards) return;
-    event.preventDefault();
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    cards.scrollIntoView({behavior:reduced ? 'auto' : 'smooth',block:'start'});
-    try { history.replaceState(null,'','#pricing'); } catch (_) {}
-  });
   var card = document.getElementById('email-support-copy');
   if (!card) return;
   function fallback() {
@@ -13113,6 +13143,50 @@ html .support-card .support-link::before,html .support-card .support-link::after
   window.addEventListener('load',fitHeaderPattern,{once:true});
   window.addEventListener('resize',fitHeaderPattern,{passive:true});
   if(window.ResizeObserver){var observer=new ResizeObserver(fitHeaderPattern);observer.observe(brand);observer.observe(header);}
+})();
+</script>
+<script>
+(function () {
+  var productUrl = 'https://superhivemarket.com/products/auto-face-mocap-pro?ref=473';
+  function productLink(className) {
+    var link = document.createElement('a');
+    link.className = className;
+    link.href = productUrl;
+    link.target = '_top';
+    return link;
+  }
+  var interactive = 'a,button,input,select,textarea,summary,[role="button"],[contenteditable="true"]';
+  document.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li').forEach(function (el) {
+    if (el.closest(interactive + ',.coupon-wrap') || el.querySelector(interactive + ',p,ul,ol') || !el.textContent.trim()) return;
+    var link = productLink('mocap-text-link');
+    while (el.firstChild) link.appendChild(el.firstChild);
+    el.appendChild(link);
+  });
+  document.querySelectorAll('.seam-label').forEach(function (label) {
+    if (label.closest(interactive)) return;
+    var link = productLink('mocap-divider-link');
+    link.setAttribute('aria-label', label.textContent.trim() + ' — view Auto Face MoCap Pro');
+    label.parentNode.insertBefore(link, label);
+  });
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href]');
+    if (!link || link.href !== productUrl || event.button !== 0 ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    try {
+      history.replaceState(Object.assign({}, history.state, {
+        mocapReturnPosition: { x: window.scrollX, y: window.scrollY }
+      }), '');
+    } catch (error) { /* Native history restoration remains available. */ }
+  }, true);
+  window.addEventListener('pageshow', function (event) {
+    var nav = performance.getEntriesByType('navigation')[0];
+    var position = history.state && history.state.mocapReturnPosition;
+    if (position && (event.persisted || (nav && nav.type === 'back_forward'))) {
+      requestAnimationFrame(function () {
+        window.scrollTo({ left: position.x, top: position.y, behavior: 'instant' });
+      });
+    }
+  });
 })();
 </script>
 </body>
