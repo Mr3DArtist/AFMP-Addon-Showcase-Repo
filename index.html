@@ -14250,5 +14250,20 @@ html.embedded-page * {
   -ms-overflow-style: none !important;
 }
 </style>
+<script id="iframe-one-pixel-wheel">
+(function () {
+  if (window.self === window.top) return;
+  window.addEventListener('wheel', function (event) {
+    if (event.ctrlKey || event.metaKey || !event.deltaY) return;
+    if (!event.cancelable) return;
+    event.preventDefault();
+    window.scrollBy({
+      top: event.deltaY > 0 ? 1 : -1,
+      left: 0,
+      behavior: 'instant'
+    });
+  }, { passive: false, capture: true });
+})();
+</script>
 </body>
 </html>
