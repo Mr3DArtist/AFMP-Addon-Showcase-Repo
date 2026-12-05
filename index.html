@@ -14227,5 +14227,11 @@ html.embedded-page #interactiveBg {
   display: block !important;
 }
 </style>
+<style id="embedded-scrollbar-hidden">
+html.embedded-page,
+html.embedded-page body { scrollbar-width: none; }
+html.embedded-page::-webkit-scrollbar,
+html.embedded-page body::-webkit-scrollbar { display: none; width: 0; height: 0; }
+</style>
 </body>
 </html>
