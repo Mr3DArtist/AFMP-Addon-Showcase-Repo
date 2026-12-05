@@ -14250,5 +14250,12 @@ html.embedded-page * {
   -ms-overflow-style: none !important;
 }
 </style>
+<style id="iframe-no-internal-scroll">
+html.embedded-page,
+html.embedded-page body {
+  overflow: clip !important;
+  overscroll-behavior: auto !important;
+}
+</style>
 </body>
 </html>
