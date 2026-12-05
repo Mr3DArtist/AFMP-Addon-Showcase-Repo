@@ -14233,5 +14233,22 @@ html.embedded-page body { scrollbar-width: none; }
 html.embedded-page::-webkit-scrollbar,
 html.embedded-page body::-webkit-scrollbar { display: none; width: 0; height: 0; }
 </style>
+<style id="iframe-scrollbar-override">
+html, body {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+html.embedded-page *::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+html.embedded-page * {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+</style>
 </body>
 </html>
