@@ -4,6 +4,62 @@
 <meta charset="UTF-8" />
 <!-- Edit the expiry badge text here. -->
 <meta name="offer-expiry" content="Valid through December 6, 2026" />
+<!-- EDIT OFFER DETAILS HERE. Prices are entered without the dollar sign.
+     The discount label and sale price are independent values. -->
+<script id="offer-settings" type="application/json">
+{
+  "title": "Limited Time OFFER",
+  "discount": "37% Off",
+  "regularPrice": "99",
+  "salePrice": "64.35",
+  "couponCode": "mr3dbf37"
+}
+</script>
+<!-- Character buttons. Replace each empty URL with its character page link. -->
+<script id="character-links-config" type="application/json">
+[
+  {
+    "name": "Test-Chan",
+    "url": "https://kanafuyuko.booth.pm/items/5419110"
+  },
+  {
+    "name": "Girl",
+    "url": "https://blendswap.com/blend/27123"
+  },
+  {
+    "name": "Jay",
+    "url": "https://studio.blender.org/characters/jay/v1/"
+  },
+  {
+    "name": "Snail",
+    "url": "https://studio.blender.org/characters/forest-animals/v1/"
+  },
+  {
+    "name": "Test-Kun",
+    "url": "https://booth.pm/en/items/5420804"
+  },
+  {
+    "name": "MetaHuman",
+    "url": "https://dragonboots.gumroad.com/l/metahumanhead?a=142283955"
+  },
+  {
+    "name": "Judy Hopps",
+    "url": "https://blendswap.com/blend/17309"
+  },
+  {
+    "name": "Horse",
+    "url": "https://www.blendkit.com/r/mr3d/?redirect_to=/asset-gallery-detail/c53548c6-39cb-47bc-a206-6714a2f9a25d/"
+  },
+  {
+    "name": "Golden Dog",
+    "url": "https://www.blendkit.com/r/mr3d/?redirect_to=/asset-gallery-detail/77a28680-29f7-4408-83ba-2fe4a894270a/?query=category_subtree:mammal+dog+order:_score"
+  },
+  {
+    "name": "Cat",
+    "url": "https://www.blendkit.com/r/mr3d/?redirect_to=/asset-gallery-detail/e90b5a03-e622-49a4-a1ee-b35506b1d4d5/"
+  }
+]
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Auto Face MoCap Pro, Facial Motion Capture for Blender</title>
 <meta name="description" content="Auto Face MoCap Pro turns any webcam or video clip into clean, production ready facial animation for Blender. Auto maps to Rigify, ARP and custom face rigs in minutes." />
@@ -2006,7 +2062,7 @@ header.site-header {
   .offer-band .coupon-wrap > a.coupon-btn { animation: couponSpotlight 2.5s ease-in-out infinite; }
 }
 .mocap-text-link { color: inherit; text-decoration: inherit; }
-a[href^="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"] { text-decoration: none !important; }
+a[href*="superhivemarket.com/products/auto-face-mocap-pro?"][href*="ref=473"] { text-decoration: none !important; }
 .mocap-divider-link { position: absolute; top: 0; left: 4%; width: 92%; height: 1.5rem; transform: translateY(-50%); z-index: 4; }
 .sub-divider > .mocap-divider-link { left: 0; width: 100%; }
 .clip-product-link { position: absolute; inset: 0; z-index: 1; cursor: pointer; }
@@ -5615,7 +5671,7 @@ html.embedded-page body { color-scheme: dark; }
            ⚠ `aria-label="Auto Face MoCap Pro home"` still says "home" and is left
            exactly as it was — the owner scoped this to the link. It now announces a
            destination the link no longer has; dropping " home" is a one-word edit. -->
-      <a class="brand" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="Auto Face MoCap Pro home">
+      <a class="brand" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer" aria-label="Auto Face MoCap Pro home">
         <span class="brand-mark">
           <img src="https://mr3dpageclips.carrd.co/assets/images/image11.png?v=9efd0633" alt="Auto Face MoCap Pro logo" style="width:auto;height:auto;max-width:44px;max-height:44px;object-fit:contain;display:block;" />
         </span>
@@ -5642,11 +5698,11 @@ html.embedded-page body { color-scheme: dark; }
            the gallery thumbnail and the "More from Mr3D" entry point at that sibling
            product itself, which is a different destination from a version history. This
            was a URL fix on one affordance, not a site-wide slug rename. -->
-      <a class="version-badge" href="https://superhivemarket.com/products/auto-face-mocap-pro/versions?ref=473" target="_blank" rel="noopener" title="Open changelog">
+      <a class="version-badge" href="https://superhivemarket.com/products/auto-face-mocap-pro/versions?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener" title="Open changelog">
         <span class="latest-tag"><span class="latest-dot"></span><span>Latest</span></span>
         <span class="vb-version">v1.0.1</span>
       </a>
-      <a class="vb-changelog" href="https://superhivemarket.com/products/auto-face-mocap-pro/versions?ref=473" target="_blank" rel="noopener">Click for Changelog</a>
+      <a class="vb-changelog" href="https://superhivemarket.com/products/auto-face-mocap-pro/versions?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener">Click for Changelog</a>
       <time class="vb-updated" datetime="2026-11-13">Updated Nov 13, 2026</time>
     </div>
 
@@ -5667,7 +5723,7 @@ html.embedded-page body { color-scheme: dark; }
            the `FAQ` + `<span class="must-read">Must Read</span>` markup is byte for
            byte what it was, so the gleam exclusion that names `.faq-btn` still matches
            it and the pill stays out of the button effect as before. -->
-      <a class="faq-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro/faq?ref=473" target="_blank" rel="noopener noreferrer" title="FAQ">FAQ <span class="must-read">Must Read</span></a>
+      <a class="faq-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro/faq?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener noreferrer" title="FAQ">FAQ <span class="must-read">Must Read</span></a>
     </div>
   </div>
 </header>
@@ -5677,16 +5733,16 @@ html.embedded-page body { color-scheme: dark; }
 <!-- because the scrollspy highlights left-to-right as you descend.  -->
 <!-- ============================================================ -->
 <nav class="quick-nav" aria-label="Jump to a section">
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#workflow" data-section="workflow" target="_top">Workflow</a>
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#features" data-section="features" target="_top">Features</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=workflow&amp;ref=473#workflow" data-section="workflow" target="_top">Workflow</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=features&amp;ref=473#features" data-section="features" target="_top">Features</a>
   <!-- ⛔ DOCUMENT ORDER matters here: the scrollspy walks the list left-to-right as you
        descend, so this pill sits above Support because the section does. -->
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#shapekeys" data-section="shapekeys" target="_top">Shapekeys</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=shapekeys&amp;ref=473#shapekeys" data-section="shapekeys" target="_top">Shapekeys</a>
   <!-- the Human Generator card inside #shapekeys — it sits after Shapekeys for the same reason -->
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#character" data-section="character" target="_top">Character</a>
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#showcase" data-section="showcase" target="_top">Support</a>
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#pricing" data-section="pricing" target="_top">Pricing</a>
-  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473#howto" data-section="howto" target="_top">How to</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=character&amp;ref=473#character" data-section="character" target="_top">Character</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=support&amp;ref=473#showcase" data-section="showcase" target="_top">Support</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=pricing&amp;ref=473#pricing" data-section="pricing" target="_top">Pricing</a>
+  <a href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=how_to&amp;ref=473#howto" data-section="howto" target="_top">How to</a>
 </nav>
 
 <main id="top">
@@ -5721,7 +5777,7 @@ html.embedded-page body { color-scheme: dark; }
          order so the reading order still makes sense with styles off. -->
     <div class="so-kicker">Special Offer</div>
 
-    <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+    <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
       <div class="so-title">Limited Time OFFER</div>
       <div class="so-prices">
         <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
@@ -5740,8 +5796,8 @@ html.embedded-page body { color-scheme: dark; }
              wires the copy. The click handler does not preventDefault when the
              synchronous copy succeeds, so this navigation rides the same click. -->
         <a class="coupon-btn" id="couponBtnBand"
-           href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
-           data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
+           href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
+           data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
            target="_top" rel="noopener"
            aria-label="Copy the 35% off coupon code and open the store">
           <span class="coupon-discount">35% Off</span>
@@ -5757,7 +5813,7 @@ html.embedded-page body { color-scheme: dark; }
 
     <!-- Right cell — the demo clip. This cell was deliberately EMPTY until now
          ("keep the right side empty"); it holds the clip instead. -->
-    <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+    <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
       <!-- An <img>, not a <video>: the clip is an alpha-carrying animated GIF (453x391,
            the box's own 453/391), so it loops by itself with no player. Being an <img> also
            makes it invisible to the clip-bar builder, which only walks <video> elements,
@@ -5770,6 +5826,10 @@ html.embedded-page body { color-scheme: dark; }
     </a>
   </div>
 </section>
+<div class="inside-button-wrap">
+  <a class="btn btn-primary action-flow-button" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&amp;utm_medium=cta&amp;utm_campaign=demo&amp;utm_content=see_in_action&amp;ref=473" target="_top"><span class="flow-arriving"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span><span class="flow-label">SEE IN ACTION</span><span class="flow-circle" aria-hidden="true"></span><span class="flow-leaving"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></a>
+</div>
+
 
 <!-- ============================================================ -->
 <!-- 2. HERO -->
@@ -5863,7 +5923,7 @@ html.embedded-page body { color-scheme: dark; }
            in one afternoon; never delete this .hero-side div, only its src changes. -->
       <div class="quickfog-outer hero-side reveal">
         <video muted loop playsinline data-autoplay data-no-clip-bar src="https://mr3dpageclips.carrd.co/assets/videos/video52.mp4?v=60f93278" aria-label="Demo clip (left)"></video>
-        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
       </div>
       <div class="hero-center">
         <div class="quickfog-outer hero-copy-card">
@@ -5888,14 +5948,17 @@ html.embedded-page body { color-scheme: dark; }
               allowfullscreen></iframe>
           </div>
         </div>
-        <a class="clip-store-caption" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener">View Auto Face MoCap Pro on Superhive</a>
 
+        <section class="character-links-panel" aria-labelledby="character-links-heading">
+          <h2 id="character-links-heading">Meet the Characters</h2>
+          <div class="character-links-grid" id="character-links-grid"></div>
+        </section>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
+          <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">
             Get Now
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro/docs?ref=473" target="_blank" rel="noopener noreferrer">Documentation</a>
+          <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro/docs?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener noreferrer">Documentation</a>
         </div>
         <p class="hero-note">100% Local • Your Footage Never Leaves Your PC</p>
       </div>
@@ -5913,7 +5976,7 @@ html.embedded-page body { color-scheme: dark; }
            ⛔ The CARD is the invariant, the clip is not — do not delete this .hero-side. -->
       <div class="quickfog-outer hero-side reveal">
         <video muted loop playsinline data-autoplay data-no-clip-bar src="https://mr3dpageclips.carrd.co/assets/videos/video51.mp4?v=48c2e3cf" aria-label="Demo clip (right)"></video>
-        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+        <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
       </div>
     </div>
 
@@ -5973,8 +6036,10 @@ html.embedded-page body { color-scheme: dark; }
       <!-- Hero clip — hosted on the Mr3D carrd CDN (was a placeholder pointing at
            assets/videos/hero-demo.mp4, which was never added). Swap the src to use
            a local file instead. -->
-      <video muted loop playsinline data-autoplay aria-label="Auto Face MoCap Pro demo preview" src="https://mr3dpageclips.carrd.co/assets/videos/video44.mp4?v=b6fce8a5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-      <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+      <video muted loop playsinline aria-label="Auto Face MoCap Pro demo preview" src="https://mr3dpageclips.carrd.co/assets/videos/video44.mp4?v=b6fce8a5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
+      <a class="hero-demo-launch" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" aria-label="Open the store and play the demo clip">
+        <span class="hero-demo-prompt"><span class="hero-demo-icon" aria-hidden="true">&#9654;</span><span>Click to play the Demo Clip</span></span>
+      </a>
       <div class="grid-lines"></div>
       <!-- the progress bar is injected by the page script, for this clip and every
            other <video> on the page (see "Clip progress bars" in the CSS) -->
@@ -6273,7 +6338,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Video to character preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video54.mp4?v=18e0faa3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Video to Character</span>
         </div>
       </div>
@@ -6314,13 +6379,13 @@ html.embedded-page body { color-scheme: dark; }
              it is uncropped at whatever size it is given. -->
         <div class="feature-media" role="group" aria-label="Rig mapping preview" style="flex:0 1 70%;width:70%;min-width:0;margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video37.mp4?v=4b53155c" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
         </div>
         <!-- The Final Take clip, moved out of its own row. Its cell is the clip's own portrait
              shape, so it fills it: no letterbox bands and still never cropped. -->
         <div class="feature-media" role="group" aria-label="Finished performance preview" style="flex:0 1 30%;width:30%;min-width:0;margin:0;aspect-ratio:464/832">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video42.mp4?v=2ac0643f" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Final Take</span>
         </div>
       </div>
@@ -6341,7 +6406,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="ARKit shape keys preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video41.mp4?v=2983c6a1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">ARKit Shape Keys</span>
         </div>
       </div>
@@ -6361,7 +6426,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Side by side preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video38.mp4?v=9bc7cfe1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Side by Side</span>
         </div>
       </div>
@@ -6416,7 +6481,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Character type popup preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video56.mp4?v=ddcb36f9" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Character Type</span>
         </div>
       </div>
@@ -6437,7 +6502,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Register character preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video39.mp4?v=91e84c89" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Register Character</span>
         </div>
       </div>
@@ -6457,7 +6522,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Lipsync preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video43.mp4?v=49f0fe46" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Lipsync</span>
         </div>
       </div>
@@ -6478,7 +6543,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Tracking preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video40.mp4?v=7fad27eb" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Tracking</span>
         </div>
       </div>
@@ -6510,7 +6575,7 @@ html.embedded-page body { color-scheme: dark; }
           <!-- The owner swaps this clip; the ?v= token is what stops carrd's 7-day cache
                (and its edge copy) pinning the old one — same reason the hero rails carry it. -->
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video50.mp4?v=b63d3f92" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Facial Tuning</span>
         </div>
       </div>
@@ -6545,7 +6610,7 @@ html.embedded-page body { color-scheme: dark; }
                The ?v= token is the file's ETag (refreshed by /updateclips) — the CDN's 7-day
                cache would otherwise pin the old bytes for a week. -->
           <video muted loop playsinline data-autoplay src="https://mr3dpageclips.carrd.co/assets/videos/video53.mp4?v=8ba541a2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Layered Mocaps</span>
         </div>
       </div>
@@ -6569,7 +6634,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Live preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/live-preview.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Live Preview</span>
         </div>
       </div>
@@ -6590,7 +6655,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Export preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/export.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Export</span>
         </div>
       </div>
@@ -6616,7 +6681,7 @@ html.embedded-page body { color-scheme: dark; }
         </div>
         <div class="feature-media" role="group" aria-label="Expression presets preview" style="margin:0;">
           <video muted loop playsinline data-autoplay src="assets/videos/presets.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1"></video>
-          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
+          <a class="clip-product-link" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener" aria-label="View Auto Face MoCap Pro on Superhive"></a>
           <span class="media-tag">Presets</span>
         </div>
       </div>
@@ -6657,7 +6722,7 @@ html.embedded-page body { color-scheme: dark; }
         more for a single character.
       </p>
       <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;margin-top:.7rem;">
-        <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> does that part for you. It creates the ARKit shape keys on your character in about 10 to
+        <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f1&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> does that part for you. It creates the ARKit shape keys on your character in about 10 to
         15 minutes, so the same character is ready for mocap the day you start instead of next week.
       </p>
     </div>
@@ -6666,10 +6731,10 @@ html.embedded-page body { color-scheme: dark; }
          '…/image19.jpg' in the next card and about about face it in detail").
          The source is 1200x320 (15:4) so it is dropped in at its own aspect, width:100%.
          ⛔ The banner became a link on his word (2026-10-01: "and for the faceit too
-         'https://superhivemarket.com/products/faceit?ref=473'") — the same treatment the Human
+         'https://superhivemarket.com/products/faceit?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473'") — the same treatment the Human
          Generator banner got, since he asked for the link "to every where" each name is. -->
     <div class="quickfog-outer reveal" style="padding:.6rem;margin-top:1rem;">
-      <a class="prod-banner" href="https://superhivemarket.com/products/faceit?ref=473"
+      <a class="prod-banner" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=shapekeys_faceit_banner_1&amp;ref=473"
          target="_blank" rel="noopener noreferrer" title="Faceit on Superhive">
         <img src="https://mr3dpageclips.carrd.co/assets/images/image19.jpg?v=65f26d4e"
              alt="Faceit — quick and easy facial expressions in Blender" width="1200" height="320" />
@@ -6678,28 +6743,28 @@ html.embedded-page body { color-scheme: dark; }
         <!-- Copy replaced wholesale on the owner's word (2026-10-01) — his text, converted from the
              markdown he pasted: `##` became the card's h3, the `-` list became the page's own
              `.check-list` (same tick style this card already used), and `**…**` became <strong>. -->
-        <h3 class="feature-title" style="text-align:center;margin-bottom:.7rem;">What <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> Does</h3>
+        <h3 class="feature-title" style="text-align:center;margin-bottom:.7rem;">What <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f2&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> Does</h3>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;">
-          <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> is the Blender add-on that handles the character-preparation side of this workflow.
-          Instead of manually sculpting all 52 ARKit facial shape keys one by one, <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> gives you a
+          <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f3&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> is the Blender add-on that handles the character-preparation side of this workflow.
+          Instead of manually sculpting all 52 ARKit facial shape keys one by one, <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f4&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> gives you a
           semi-automatic system for generating them specifically for your character.
         </p>
         <ul class="check-list" style="max-width:78ch;margin-inline:auto;">
           <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Creates the full set of 52 ARKit-compatible facial shape keys</li>
           <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Can reduce hours of manual shape-key work to a much faster setup process</li>
-          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Works with an existing compatible face rig, or <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> can generate its own facial rig</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Works with an existing compatible face rig, or <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f5&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> can generate its own facial rig</span></li>
           <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Lets you refine individual expressions before baking the final shape keys</li>
           <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Prepares the character so those shapes can then be driven by facial motion-capture data</li>
         </ul>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;margin-top:.9rem;">
-          Once everything looks right, <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> bakes those expressions into the character as the 52 ARKit
+          Once everything looks right, <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f6&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> bakes those expressions into the character as the 52 ARKit
           shape keys.
         </p>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;margin-top:.7rem;">
           That's where Auto Face MoCap Pro takes over.
         </p>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;margin-top:.7rem;">
-          <strong><a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> prepares the face. Auto Face MoCap Pro animates it.</strong>
+          <strong><a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f7&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> prepares the face. Auto Face MoCap Pro animates it.</strong>
         </p>
       </div>
     </div>
@@ -6707,7 +6772,7 @@ html.embedded-page body { color-scheme: dark; }
     <!-- CARD 3 — Human Generator (owner, 2026-10-01: "create a main card and place this
          '…/image20.jpg' and talk about human generator and how it's compatible with auto face mocap
          pro for facial mocap" and "add this link to the image
-         https://superhivemarket.com/products/humgen3d?ref=473").
+         https://superhivemarket.com/products/humgen3d?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473").
          The banner is 1200x600 (2:1) so it drops in at its own aspect, width:100%. ⛔ The whole
          image is the link (his ref URL) — nothing else was asked for as a CTA; the hover pill is
          only there so a visitor can tell the image is clickable. -->
@@ -6727,7 +6792,7 @@ html.embedded-page body { color-scheme: dark; }
          scroll to human generator card") — the pill must land on THIS card, not on the #shapekeys
          section. It carries scroll-margin like a section so the sticky header + nav clear it. -->
     <div class="quickfog-outer reveal" id="character" style="padding:.6rem;margin-top:1rem;">
-      <a class="prod-banner" href="https://superhivemarket.com/products/humgen3d?ref=473"
+      <a class="prod-banner" href="https://superhivemarket.com/products/humgen3d?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=shapekeys_human_generator_banner_1&amp;ref=473"
          target="_blank" rel="noopener noreferrer" title="Human Generator on Superhive">
         <img src="https://mr3dpageclips.carrd.co/assets/images/image20.jpg?v=88038710"
              alt="Human Generator Ultimate — generated characters in Blender"
@@ -6737,9 +6802,9 @@ html.embedded-page body { color-scheme: dark; }
         <!-- Copy replaced wholesale on the owner's word (2026-10-01) — his text, verbatim: the two
              middle lines become the section's usual tick list (the same furniture the Faceit card
              above uses), the closing line is his, in bold. -->
-        <h3 class="feature-title" style="text-align:center;margin-bottom:.7rem;">Works With <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a></h3>
+        <h3 class="feature-title" style="text-align:center;margin-bottom:.7rem;">Works With <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=h1&amp;ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a></h3>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;">
-          <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a> gives you a fast way to create the complete character before the mocap stage.
+          <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=h2&amp;ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a> gives you a fast way to create the complete character before the mocap stage.
           Build a customizable human directly inside Blender with the body, face, skin, hair, clothing,
           and animation rig already set up.
         </p>
@@ -6752,11 +6817,11 @@ html.embedded-page body { color-scheme: dark; }
                sentence would split it into three columns ("Add" | "Human Generator" | "'s facial
                rig…") with the list gap between them. The span keeps the sentence one flex item and
                the link inline inside it. -->
-          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Add <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a>'s facial rig to load the 52 facial shape keys</span></li>
+          <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Add <a class="prod-link" href="https://superhivemarket.com/products/humgen3d?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=h3&amp;ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a>'s facial rig to load the 52 facial shape keys</span></li>
           <li><span class="check-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Auto Face MoCap Pro can then drive those expressions using your video mocap</li>
         </ul>
         <p class="feature-copy" style="text-align:center;max-width:78ch;margin-inline:auto;margin-top:.9rem;">
-          <strong><a class="prod-link" href="https://superhivemarket.com/products/humgen3d?ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a> builds and rigs the character. Auto Face MoCap Pro brings the face to life.</strong>
+          <strong><a class="prod-link" href="https://superhivemarket.com/products/humgen3d?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=h4&amp;ref=473" target="_blank" rel="noopener noreferrer">Human Generator</a> builds and rigs the character. Auto Face MoCap Pro brings the face to life.</strong>
         </p>
       </div>
     </div>
@@ -6808,7 +6873,7 @@ html.embedded-page body { color-scheme: dark; }
         </span>
       </a>
 
-      <a class="support-card" href="https://superhivemarket.com/products/auto-face-mocap-pro/docs?ref=473" target="_blank" rel="noopener noreferrer">
+      <a class="support-card" href="https://superhivemarket.com/products/auto-face-mocap-pro/docs?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener noreferrer">
         <div class="support-card-top">
           <span class="support-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
@@ -6892,7 +6957,7 @@ html.embedded-page body { color-scheme: dark; }
           <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
         </button>
         <div class="acc-body">
-          <div class="acc-inner">While No Rigged Characters are supported only Characters with ARkit Shapekeys are but if your character has Facial rig you can use <a class="prod-link" href="https://superhivemarket.com/products/faceit?ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> Addon for creating ARkit Shapekeys (Creating Shapekeys Take 10 to 15 mins) or with any other addon or your choose then you can start Generating MoCap in Seconds</div>
+          <div class="acc-inner">While No Rigged Characters are supported only Characters with ARkit Shapekeys are but if your character has Facial rig you can use <a class="prod-link" href="https://superhivemarket.com/products/faceit?utm_source=product_embed&amp;utm_medium=referral&amp;utm_campaign=auto_face_mocap_pro&amp;utm_content=f8&amp;ref=473" target="_blank" rel="noopener noreferrer">Faceit</a> Addon for creating ARkit Shapekeys (Creating Shapekeys Take 10 to 15 mins) or with any other addon or your choose then you can start Generating MoCap in Seconds</div>
         </div>
       </div>
 
@@ -6924,7 +6989,7 @@ html.embedded-page body { color-scheme: dark; }
       </div>
       <h3>Still have questions?</h3>
       <p>If you can&rsquo;t find the answer you&rsquo;re looking for, please chat to our support team.</p>
-      <a class="faq-cta" href="https://superhivemarket.com/creators/mr3d?ref=473" target="_blank" rel="noopener noreferrer">Get in touch</a>
+      <a class="faq-cta" href="https://superhivemarket.com/creators/mr3d?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_blank" rel="noopener noreferrer">Get in touch</a>
     </div>
 
     <div class="purchase-warning reveal">
@@ -7009,7 +7074,7 @@ html.embedded-page body { color-scheme: dark; }
              ⛔ STYLING IS UNCHANGED: same `.btn.btn-primary`, so padding, radius,
              weight, the `margin-top: auto` pin and the hover lift are the shared rules'.
              The label IS the accessible name; no `aria-label` restates or replaces it. -->
-        <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">Get Personal</a>
+        <a class="btn btn-primary" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">Get Personal</a>
       </div>
 
       <!-- Commercial — one seat, commercial licence -->
@@ -7023,7 +7088,7 @@ html.embedded-page body { color-scheme: dark; }
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Individual</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
         </ul>
-        <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">Get Commercial</a>
+        <a class="btn btn-ghost" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">Get Commercial</a>
       </div>
 
       <!-- Commercial Team — row 1, column 3 — tier accent: violet -->
@@ -7043,7 +7108,7 @@ html.embedded-page body { color-scheme: dark; }
              already the whole accessible name, so the glyph must not repeat it into the
              reading order. Same 24-unit stroke idiom the hero's "Get Now" arrow uses,
              at the same 16px. -->
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           Get Team
         </a>
@@ -7063,7 +7128,7 @@ html.embedded-page body { color-scheme: dark; }
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>For Studio</li>
         </ul>
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
           Get Studio
         </a>
@@ -7083,7 +7148,7 @@ html.embedded-page body { color-scheme: dark; }
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Updates &amp; Support (12 Months)</li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>For Studio</li>
         </ul>
-        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer">
+        <a class="btn btn-ghost tier-btn" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
           Get Bigger Studio
         </a>
@@ -7144,7 +7209,7 @@ html.embedded-page body { color-scheme: dark; }
     <div class="ob-inner">
       <div class="so-kicker">Special Offer</div>
 
-      <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+      <a class="ob-copy" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
         <div class="so-title">Limited Time OFFER</div>
         <div class="so-prices">
           <span class="so-old" data-price="regular" data-fmt="usd">$99</span>
@@ -7155,8 +7220,8 @@ html.embedded-page body { color-scheme: dark; }
       <div class="ob-mid">
         <div class="coupon-wrap">
           <a class="coupon-btn" id="couponBtnPricing"
-             href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
-             data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473"
+             href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
+             data-href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473&amp;variant=23321"
              target="_top" rel="noopener"
              aria-label="Copy the 35% off coupon code and open the store">
             <span class="coupon-discount">35% Off</span>
@@ -7170,7 +7235,7 @@ html.embedded-page body { color-scheme: dark; }
       </div>
       <p class="coupon-checkout-note">Click <strong>Copy</strong>, then paste in the checkout box.</p>
 
-      <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
+      <a class="ob-media" href="https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473" target="_top" rel="noopener noreferrer" aria-label="View Auto Face MoCap Pro on Superhive">
         <!-- Same file, same URL, replaced in place — the ?v= token carries the version
              (see _updateclips.py / the /updateclips command). -->
         <img src="https://mr3dpageclips.carrd.co/assets/images/image18.gif?v=110e3b49"
@@ -7210,7 +7275,6 @@ html.embedded-page body { color-scheme: dark; }
           allowfullscreen
           style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;margin-top:1.25rem;"
         ></iframe>
-        <a class="clip-store-caption" href="https://superhivemarket.com/products/auto-face-mocap-pro?ref=473" target="_top" rel="noopener">View Auto Face MoCap Pro on Superhive</a>
       </div>
     </div>
     <div class="support-grid" hidden style="display:none!important;">
@@ -8552,6 +8616,20 @@ html.embedded-page body { color-scheme: dark; }
      stay in their fixed 30/70 layout. Nothing to run here. */
 })();
 </script>
+<script id="apply-offer-settings">
+(function () {
+  var settings = JSON.parse(document.getElementById('offer-settings').textContent);
+  document.querySelectorAll('.offer-band .so-title').forEach(function (el) { el.textContent = settings.title; });
+  document.querySelectorAll('.coupon-discount').forEach(function (el) { el.textContent = settings.discount; });
+  document.querySelectorAll('.coupon-code').forEach(function (el) { el.textContent = settings.couponCode; });
+  document.querySelectorAll('[data-price-src="regular"],[data-price="regular"]').forEach(function (el) {
+    el.textContent = el.hasAttribute('data-price-src') ? settings.regularPrice : '$' + settings.regularPrice;
+  });
+  document.querySelectorAll('[data-price-src="offer"],[data-price="offer"]').forEach(function (el) {
+    el.textContent = '$' + settings.salePrice;
+  });
+})();
+</script>
 <script>
 /* Coupon codes — robust copy that works even in sandboxed panels */
 (function () {
@@ -8773,6 +8851,7 @@ html.embedded-page body { color-scheme: dark; }
      the fallback on the SAME control instead of growing a second button, and it is why
      `navArmed` short-circuits BEFORE `preventDefault()` rather than after. */
   var DELAY_MS = 100;
+  var settingsDiscount = JSON.parse(document.getElementById('offer-settings').textContent).discount;
   var couponBtns = document.querySelectorAll('.coupon-btn');
   var revealDuration = 25000;
   var revealKey = 'coupon:visible-until:' + location.pathname + ':' +
@@ -8787,8 +8866,8 @@ html.embedded-page body { color-scheme: dark; }
     couponBtns.forEach(function (btn) {
       btn.classList.toggle('copied', visible);
       var code = btn.querySelector('.coupon-code').textContent.trim();
-      btn.setAttribute('aria-label', visible ? 'Copy the 35% off coupon ' + code + ' and open the store' :
-        'Copy the 35% off coupon code and open the store');
+      btn.setAttribute('aria-label', visible ? 'Copy the ' + settingsDiscount + ' coupon ' + code + ' and open the store' :
+        'Copy the ' + settingsDiscount + ' coupon code and open the store');
       if (visible) return;
       btn.querySelector('.coupon-copy').textContent = 'Copy';
       var wrap = btn.closest('.coupon-wrap');
@@ -13147,7 +13226,7 @@ html .support-card .support-link::before,html .support-card .support-link::after
 </script>
 <script>
 (function () {
-  var productUrl = 'https://superhivemarket.com/products/auto-face-mocap-pro?ref=473';
+  var productUrl = 'https://superhivemarket.com/products/auto-face-mocap-pro?utm_source=product_embed&utm_medium=referral&utm_campaign=auto_face_mocap_pro&ref=473';
   function productLink(className) {
     var link = document.createElement('a');
     link.className = className;
@@ -13156,8 +13235,8 @@ html .support-card .support-link::before,html .support-card .support-link::after
     return link;
   }
   var interactive = 'a,button,input,select,textarea,summary,[role="button"],[contenteditable="true"]';
-  document.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li').forEach(function (el) {
-    if (el.closest(interactive + ',.coupon-wrap') || el.querySelector(interactive + ',p,ul,ol') || !el.textContent.trim()) return;
+  document.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li:not(:has(.step-num)),.compare-steps li > span:not(.step-num)').forEach(function (el) {
+    if (el.closest(interactive + ',.coupon-wrap,.character-links-panel') || el.querySelector(interactive + ',p,ul,ol') || !el.textContent.trim()) return;
     var link = productLink('mocap-text-link');
     while (el.firstChild) link.appendChild(el.firstChild);
     el.appendChild(link);
@@ -13189,5 +13268,951 @@ html .support-card .support-link::before,html .support-card .support-link::after
   });
 })();
 </script>
+<style>
+.character-links-panel { width: min(100%,580px); margin: auto; padding: 2.4rem 1rem; }
+.character-links-panel h2 { font: 700 clamp(1.2rem,2vw,1.65rem)/1.3 'Outfit',sans-serif; color: #edf9ff; letter-spacing: -.03em; margin: 0 0 1.5rem; }
+.character-links-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.character-links-grid .character-page-button { width: 100%; min-width: 0; text-align: center; font-size: .9rem; }
+.character-page-button .flow-label { overflow-wrap: anywhere; }
+@media(max-width:480px) { .character-links-grid { grid-template-columns: 1fr; } }
+</style>
+<script>
+(function () {
+  var characters = JSON.parse(document.getElementById('character-links-config').textContent);
+  var grid = document.getElementById('character-links-grid');
+  characters.forEach(function (character) {
+    var link = document.createElement('a');
+    link.className = 'character-page-button navarog-character-button action-flow-button';
+    if (character.url) {
+      link.href = character.url;
+      link.target = '_top';
+    } else {
+      link.setAttribute('role', 'link');
+      link.setAttribute('aria-disabled', 'true');
+      link.title = 'Character page link coming soon';
+    }
+    ['moon','sun'].forEach(function (mode) {
+      var state = document.createElement('span');
+      state.className = 'character-state character-' + mode;
+      var label = document.createElement('span');
+      label.className = 'combined-flow-label';
+      label.textContent = character.name;
+      state.appendChild(label);
+      if (mode === 'sun') state.setAttribute('aria-hidden','true');
+      link.appendChild(state);
+    });
+    for (var index = 1; index <= 4; index++) {
+      var light = document.createElement('span');
+      light.className = 'character-light character-light-' + index;
+      light.setAttribute('aria-hidden','true');
+      link.appendChild(light);
+    }
+    var arrowIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+    link.insertAdjacentHTML('beforeend', '<span class="combined-flow-fill" aria-hidden="true"></span><span class="combined-flow-arriving" aria-hidden="true">' + arrowIcon + '</span><span class="combined-flow-leaving" aria-hidden="true">' + arrowIcon + '</span>');
+    grid.appendChild(link);
+  });
+})();
+</script>
+<style id="clip-progress-visibility">
+body .clip-bar {
+  position: absolute !important;
+  z-index: 8 !important;
+  height: 4px !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  border-radius: 999px;
+  background: rgba(195,226,244,.28);
+  pointer-events: auto;
+}
+body .clip-bar::before { background: rgba(195,226,244,.28); }
+body .clip-bar > .clip-bar-fill {
+  position: absolute !important;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg,#0096ff,#64e6ff);
+  box-shadow: 0 0 8px rgba(34,190,255,.45);
+}
+</style>
+<script id="clip-bar-recovery">
+(function () {
+  document.querySelectorAll('video').forEach(function (video) {
+    if (video.hasAttribute('data-no-clip-bar') || video.closest('.brand-stroke-stage')) return;
+    var host = video.parentElement;
+    if (!host) return;
+    var bar = host.querySelector(':scope > .clip-bar');
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'clip-bar fx-abs';
+      var fill = document.createElement('span');
+      fill.className = 'clip-bar-fill';
+      bar.appendChild(fill);
+      host.appendChild(bar);
+      bar.addEventListener('pointerdown', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        if (Number.isFinite(video.duration) && video.duration > 0) {
+          var bounds = bar.getBoundingClientRect();
+          video.currentTime = Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width)) * video.duration;
+        }
+      });
+      bar.addEventListener('click', function (event) { event.preventDefault(); event.stopPropagation(); });
+    }
+    bar.classList.add('fx-abs');
+    if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+    var fill = bar.querySelector('.clip-bar-fill');
+    function sync() {
+      if (!fill) return;
+      var progress = Number.isFinite(video.duration) && video.duration > 0 ? video.currentTime / video.duration : 0;
+      fill.getAnimations().forEach(function (animation) { animation.cancel(); });
+      fill.style.transform = 'scaleX(' + Math.max(0, Math.min(1, progress)) + ')';
+    }
+    ['timeupdate','loadedmetadata','durationchange','seeked','playing','pause'].forEach(function (name) { video.addEventListener(name, sync); });
+    sync();
+  });
+})();
+</script>
+<style>
+.compare-steps li > .mocap-text-link { flex: 1; min-width: 0; }
+.clip-product-link { position: absolute !important; inset: 0 !important; z-index: 2 !important; }
+.feature-media:has(.media-tag) > video { object-fit: contain !important; mask-image: none !important; -webkit-mask-image: none !important; }
+</style>
+<style id="modern-clip-controls">
+body .clip-bar {
+  height: 3px !important;
+  left: 18px !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  border-radius: 999px !important;
+  background: rgba(208,235,255,.22) !important;
+  box-shadow: 0 0 0 3px rgba(3,12,22,.45),0 3px 14px rgba(0,0,0,.35);
+}
+body .clip-bar::before { background: transparent !important; }
+body .clip-bar > .clip-bar-fill {
+  border-radius: 999px;
+  background: linear-gradient(90deg,#008cff,#5ce5ff) !important;
+  box-shadow: 0 0 9px rgba(41,188,255,.45);
+}
+body .clip-bar > .clip-bar-fill::after {
+  content: ''; position: absolute; right: -3px; top: -1.5px;
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #ddfaff; box-shadow: 0 0 8px rgba(80,215,255,.65);
+}
+</style>
+<style id="modern-workflow-comparison">
+.compare-grid.compact { gap: 1.25rem !important; }
+.compare-grid.compact > .compare-card {
+  padding: clamp(1.2rem,3vw,2rem) !important;
+  border: 1px solid rgba(113,165,201,.2) !important;
+  border-radius: 24px !important;
+  background: linear-gradient(145deg,rgba(13,29,46,.9),rgba(3,10,20,.96)) !important;
+  box-shadow: inset 0 1px rgba(180,225,255,.06) !important;
+  overflow: hidden;
+}
+.compare-grid.compact > .compare-card.new {
+  border: 1px solid rgba(46,184,255,.48) !important;
+  background: radial-gradient(ellipse at 100% 0,rgba(0,150,255,.14),transparent 70%),linear-gradient(145deg,#0a2033,#030b16) !important;
+}
+.compare-card > .fx-dots { opacity: .18 !important; }
+.compare-grid.compact .compare-steps { display: grid; gap: .65rem; padding: 0; margin: 1.2rem 0 1.5rem; }
+.compare-grid.compact .compare-steps li {
+  display: flex !important; align-items: center !important; gap: .85rem !important;
+  padding: .5rem .75rem; border: 1px solid rgba(132,193,233,.09); border-radius: 13px;
+  background: rgba(130,195,235,.035); font-size: clamp(.9rem,1.2vw,1.05rem) !important;
+  line-height: 1.5 !important; min-width: 0;
+}
+.compare-grid.compact .compare-steps .step-num {
+  display: grid !important; place-items: center; flex: 0 0 28px; width: 28px; height: 28px;
+  margin: 0 !important; border-radius: 9px; font-size: .8rem;
+  background: rgba(117,166,199,.13); color: #a4c1d5; border: 1px solid rgba(117,166,199,.2);
+}
+.compare-grid.compact .new .step-num { background: rgba(0,150,255,.18); color: #73d8ff; border-color: rgba(49,183,255,.3); }
+.compare-grid.compact .compare-steps li > span:last-child { min-width: 0; flex: 1; }
+.compare-grid.compact .time-chip { border-radius: 999px; padding: .55rem 1rem; font-size: .95rem; }
+@media(max-width:700px) { .compare-grid.compact { grid-template-columns: 1fr !important; } }
+</style>
+<style>.hero-side > .clip-bar { display: none !important; }</style>
+<style id="comparison-clean-edges">
+body .compare-grid.compact > .compare-card,
+body .compare-grid.compact > .compare-card.new,
+body .compare-grid.compact > .compare-card:hover {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.compare-grid.compact > .compare-card::before,
+.compare-grid.compact > .compare-card::after,
+.compare-grid.compact > .compare-card > .fx-ring,
+.compare-grid.compact > .compare-card > .gleam-edge {
+  display: none !important;
+}
+</style>
+<style id="compact-comparison-spacing">
+body .compare-grid.compact { gap: .8rem !important; align-items: stretch; }
+body .compare-grid.compact > .compare-card {
+  padding: 1rem 1.2rem !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
+body .compare-grid.compact .compare-card h3 { margin: .4rem 0 .65rem !important; }
+body .compare-grid.compact .compare-steps { gap: .4rem !important; margin: .4rem 0 .75rem !important; }
+body .compare-grid.compact .compare-steps li {
+  padding: .35rem .65rem !important;
+  gap: .6rem !important;
+  line-height: 1.35 !important;
+}
+body .compare-grid.compact .compare-steps .step-num {
+  flex-basis: 24px !important; width: 24px !important; height: 24px !important;
+  border-radius: 7px !important; font-size: .75rem !important;
+}
+body .compare-grid.compact .time-chip { padding: .35rem .75rem !important; margin-top: .5rem !important; }
+</style>
+<style id="compact-included-spacing">
+body #workflow #included { padding-block: .6rem !important; }
+body #included .footage-lighting { margin-bottom: .65rem !important; line-height: 1.35 !important; }
+body #included ol { gap: .35rem !important; line-height: 1.35 !important; }
+body #included li { align-items: center !important; gap: .55rem !important; padding-block: .1rem; }
+body #included li::before {
+  width: 22px !important; height: 22px !important;
+  border-radius: 7px !important; font-size: .75rem !important;
+}
+body #included li > .mocap-text-link { min-width: 0; flex: 1; }
+</style>
+<style id="included-matching-step-design">
+body #included ol { gap: .4rem !important; }
+body #included li {
+  padding: .35rem .65rem !important;
+  border: 1px solid rgba(132,193,233,.09);
+  border-radius: 13px;
+  background: rgba(130,195,235,.035);
+  gap: .6rem !important;
+  align-items: center !important;
+}
+body #included li::before {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 7px !important;
+  background: rgba(0,150,255,.18) !important;
+  color: #73d8ff !important;
+  border: 1px solid rgba(49,183,255,.3);
+  font-size: .75rem !important;
+  box-sizing: border-box;
+}
+</style>
+<style id="hero-pill-visibility">
+body .hero-media { overflow: visible !important; }
+body .hero-media > .hm-tips,
+body .hero-media > .hm-dots,
+body .hero-media > .hm-nav,
+body .hero-media > .hm-badge {
+  position: absolute !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 12 !important;
+}
+body .hero-media > .hm-tips,
+body .hero-media > .hm-dots { display: flex !important; }
+body .hero-media > .hm-tips { bottom: 100% !important; top: auto !important; }
+body .hero-media > .hm-dots { bottom: 100% !important; top: auto !important; }
+body .hero-media > .hm-nav[hidden] { display: none !important; }
+</style>
+<script id="hero-selector-recovery">
+(function () {
+  var hero = document.querySelector('.hero-media');
+  if (!hero) return;
+  var dots = hero.querySelector('.hm-dots');
+  var video = hero.querySelector('video');
+  if (!dots || !video) return;
+  if (dots.children.length) return;
+  var slides = [
+    { src: 'https://mr3dpageclips.carrd.co/assets/videos/video44.mp4?v=b6fce8a5',
+      tag: 'Anime', name: 'Chan',
+      href: 'https://kanafuyuko.booth.pm/items/5419110?registration=1' },
+    { src: 'https://mr3dpageclips.carrd.co/assets/videos/video45.mp4?v=14259bb1',
+      tag: 'Anime', name: 'Kun',
+      href: 'https://booth.pm/en/items/5420804' },
+    { src: 'https://mr3dpageclips.carrd.co/assets/videos/video46.mp4?v=f9bba9b2',
+      tag: 'Mollusk (Snail)', name: 'Snail',
+      href: 'https://studio.blender.org/characters/forest-animals/v1' },
+    // ⛔ Every row MUST carry a `tag`: the swap only writes leftBadge when s.tag
+    // exists, so a row without one would leave the PREVIOUS character's tag sitting
+    // over this clip. Same class of trap as the href (see the note in apply()).
+    { src: 'https://mr3dpageclips.carrd.co/assets/videos/video47.mp4?v=4873c111',
+      tag: 'Blender Studio', name: 'Snow',
+      href: 'https://studio.blender.org/characters/snow/v4' },
+    // ⛔ NO href here on purpose — the credit is a plain label, not a link. apply()
+    // drops the href from the badge for a row like this (otherwise Snow's store page
+    // would follow the credit onto MetaHuman's clip), and the :not([href]) rules in
+    // the CSS take the chain glyph, the pointer and the hover lift off it.
+    { src: 'https://mr3dpageclips.carrd.co/assets/videos/video48.mp4?v=dfd54e68',
+      tag: 'Humanoid', name: 'Meta' }
+    // ,{ src: 'https://mr3dpageclips.carrd.co/assets/videos/videoNN.mp4',
+    //    tag: 'Realistic', name: 'Someone', href: 'https://...' }
+  ];
+  var tips = hero.querySelector('.hm-tips');
+  if (!tips) { tips = document.createElement('div'); tips.className = 'hm-tips'; hero.appendChild(tips); }
+  var labels = [], buttons = [];
+  function choose(index) {
+    var slide = slides[index];
+    if (video.getAttribute('src') !== slide.src) {
+      video.src = slide.src;
+      var playing = video.play();
+      if (playing) playing.catch(function () {});
+    }
+    labels.forEach(function (label, i) { label.classList.toggle('active', i === index); });
+    buttons.forEach(function (button, i) {
+      button.classList.toggle('active', i === index);
+      button.setAttribute('aria-selected', String(i === index));
+    });
+    var badge = hero.querySelector('.hm-badge-left');
+    if (badge) badge.textContent = slide.tag;
+    var credit = hero.querySelector('.hm-badge-right');
+    if (credit) {
+      credit.querySelector('.hm-badge-name').textContent = slide.name;
+      if (slide.href) credit.href = slide.href; else credit.removeAttribute('href');
+    }
+  }
+  slides.forEach(function (slide, index) {
+    var label = document.createElement('button');
+    label.type = 'button'; label.className = 'hm-tip'; label.textContent = slide.name;
+    label.addEventListener('click', function (event) { event.stopPropagation(); choose(index); });
+    tips.appendChild(label); labels.push(label);
+    var dot = document.createElement('button');
+    dot.type = 'button'; dot.className = 'g-dot'; dot.setAttribute('role','tab');
+    dot.setAttribute('aria-label',slide.name);
+    dot.addEventListener('click', function (event) { event.stopPropagation(); choose(index); });
+    dots.appendChild(dot); buttons.push(dot);
+  });
+    function aimRecoveryTips() {
+      if (!tips || !dots) return;
+      var tipItems = tips.children, dotItems = dots.children;
+      for (var k = 0; k < tipItems.length && k < dotItems.length; k++) {
+        var tr = tipItems[k].getBoundingClientRect();
+        var dr = dotItems[k].getBoundingClientRect();
+        if (!tr.width || !dr.width) continue;       // not laid out (hidden section)
+        var half = tr.width / 2;
+        var dx = (dr.left + dr.width / 2) - (tr.left + half);   // dot vs bubble centre
+        // ⛔⛔ The beak's SIZE grows with how far it has to travel: *"increase the tag
+        // points size when it's far away from it's dot"*. 6px half-width for a
+        // straight drop, widening with the reach — a sliver that crosses the whole row
+        // reads as a smear at a constant width, and at 6px a 127px reach is 21:1.
+        // ⛔ Capped three ways: at 14px, and at the bubble's own straight bottom edge
+        // (`half - 12`, 12px being the border-radius) so a base corner can never land
+        // in the corner arc where there is no bubble under it.
+        var bHalf = Math.max(3, Math.min(6 + Math.abs(dx) * 0.06, half - 12, 14));
+        // ⛔ keep BOTH base corners on the bubble's straight bottom edge: 12px is the
+        // border-radius, so a base corner inside that arc has no bubble under it
+        var room = Math.max(2, half - 12 - bHalf);
+        var base = Math.max(-room, Math.min(room, dx));
+        var dotX = dx + half;                       // in the bubble's own coordinates
+        var b0 = base + half - bHalf, b1 = base + half + bHalf;
+        var x0 = Math.min(b0, dotX) - 2, x1 = Math.max(b1, dotX) + 2;
+        var w = Math.max(1, x1 - x0);
+        // the tip lands ON the dot's top edge, whatever gap the layout has today
+        var len = Math.max(10, dr.top - tr.bottom + 1);
+        tipItems[k].style.setProperty('--tx', x0.toFixed(2) + 'px');
+        tipItems[k].style.setProperty('--tw', w.toFixed(2) + 'px');
+        tipItems[k].style.setProperty('--th', len.toFixed(2) + 'px');
+        tipItems[k].style.setProperty('--b0', ((b0 - x0) / w * 100).toFixed(2) + '%');
+        tipItems[k].style.setProperty('--b1', ((b1 - x0) / w * 100).toFixed(2) + '%');
+        tipItems[k].style.setProperty('--ax', ((dotX - x0) / w * 100).toFixed(2) + '%');
+        tipItems[k].style.setProperty('--tip-x', (-x0).toFixed(2) + 'px');
+      }
+    }
+  requestAnimationFrame(aimRecoveryTips);
+  window.addEventListener('resize', aimRecoveryTips);
+  if (document.fonts) document.fonts.ready.then(aimRecoveryTips);
+  new ResizeObserver(aimRecoveryTips).observe(hero);
+  choose(0);
+})();
+</script>
+<style>
+body .hero-media > .hm-tips { position: absolute !important; z-index: 14 !important; left: 50% !important; transform: translateX(-50%); bottom: 100% !important; margin-bottom: 34px !important; width: max-content; max-width: 100%; pointer-events: auto; }
+body .hero-media .hm-tip { pointer-events: auto; border: 0; font-family: inherit; }
+body .hero-media > .hm-dots { z-index: 14 !important; left: 50% !important; transform: translateX(-50%); margin-bottom: 14px !important; }
+</style>
+<style id="hero-selector-centered">
+body .hero-media > .hm-tips,
+body .hero-media > .hm-dots {
+  right: auto !important;
+  left: 50% !important;
+  width: max-content !important;
+  max-width: 100%;
+  transform: translateX(-50%) !important;
+}
+body .hero-media .hm-tip { flex-shrink: 0; }
+@media(max-width:600px) {
+  body .hero-media .hm-tip { font-size: .6rem; padding: .3rem .5rem; }
+  body .hero-media > .hm-tips { gap: .35rem; }
+}
+</style>
+<style id="hero-play-centered">
+body .hero-media > .play-btn,
+body .hero-media > .play-btn:hover,
+body .hero-media > .play-btn:active {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: translate(-50%, -50%) !important;
+  translate: none !important;
+  margin: 0 !important;
+  z-index: 10 !important;
+}
+</style>
+<script id="referral-return-position">
+(function () {
+  var key = 'mocap:referral-return:' + location.pathname;
+  var product = 'https://superhivemarket.com/products/auto-face-mocap-pro';
+  function anchors() {
+    return Array.from(document.querySelectorAll('a[href]')).filter(function (link) {
+      try { return new URL(link.href).origin + new URL(link.href).pathname === product; }
+      catch (_) { return false; }
+    });
+  }
+  document.addEventListener('click', function (event) {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    var link = event.target.closest && event.target.closest('a[href]');
+    var index = anchors().indexOf(link);
+    if (index < 0 || link.hash) return;
+    try {
+      sessionStorage.setItem(key, JSON.stringify({
+        index: index, y: window.scrollY, x: window.scrollX, time: Date.now()
+      }));
+    } catch (_) {}
+  }, true);
+  function restore(event) {
+    var saved;
+    try {
+      saved = JSON.parse(sessionStorage.getItem(key));
+      sessionStorage.removeItem(key);
+    } catch (_) { return; }
+    if (!saved || Date.now() - saved.time > 120000 || location.hash) return;
+    var nav = performance.getEntriesByType('navigation')[0];
+    if (window === window.top && !event.persisted && (!nav || nav.type !== 'back_forward')) return;
+    var stopped = false;
+    function stop() { stopped = true; }
+    window.addEventListener('wheel', stop, { once: true, passive: true });
+    window.addEventListener('touchstart', stop, { once: true, passive: true });
+    window.addEventListener('keydown', stop, { once: true });
+    function apply() {
+      if (stopped) return;
+      var link = anchors()[saved.index];
+      if (window !== window.top && link) {
+        link.scrollIntoView({ block: 'center', behavior: 'instant' });
+      } else {
+        window.scrollTo({ top: saved.y, left: saved.x, behavior: 'instant' });
+      }
+    }
+    requestAnimationFrame(apply);
+    setTimeout(apply, 350);
+    if (document.fonts) document.fonts.ready.then(apply);
+  }
+  window.addEventListener('pageshow', restore);
+})();
+</script>
+<style id="hero-demo-invitation">
+body .hero-media > .hero-demo-launch { position: absolute !important; inset: 0 !important; z-index: 11 !important; display: grid; place-items: center; text-decoration: none; background: rgba(2,10,20,.15); }
+.hero-demo-prompt { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1.4rem 2rem; border: 1px solid rgba(117,214,255,.45); border-radius: 26px; color: #f1fbff; background: linear-gradient(135deg,rgba(5,42,66,.88),rgba(3,11,23,.85)); box-shadow: 0 12px 50px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.12); backdrop-filter: blur(12px); font: 600 clamp(.95rem,2vw,1.35rem)/1.3 'Outfit',sans-serif; }
+.hero-demo-icon { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: #39caff; color: #032236; box-shadow: 0 0 30px rgba(0,150,255,.35); font-size: 1.5rem; padding-left: 3px; }
+.hero-demo-launch:hover .hero-demo-prompt { border-color: #69dcff; box-shadow: 0 0 35px rgba(0,150,255,.24); }
+.hero-demo-launch:focus-visible { outline: 3px solid #69dcff; outline-offset: -5px; }
+body .hero-media.demo-started > .hero-demo-launch { display: none !important; }
+body .hero-media:not(.demo-started) > .play-btn { visibility: hidden !important; }
+</style>
+<script id="hero-demo-intent">
+(function () {
+  var hero = document.querySelector('.hero-media');
+  var video = hero && hero.querySelector('video');
+  var launch = hero && hero.querySelector('.hero-demo-launch');
+  if (!video || !launch) return;
+  var key = 'mocap:play-demo:' + location.pathname;
+  var expiryKey = 'mocap:demo-overlay-until:' + location.pathname;
+  var hiddenUntil = 0;
+  var expiryTimer;
+  try { hiddenUntil = Number(sessionStorage.getItem(expiryKey)); } catch (_) {}
+  var allowed = hiddenUntil > Date.now();
+  function syncOverlay() {
+    clearTimeout(expiryTimer);
+    var remaining = hiddenUntil - Date.now();
+    var hidden = remaining > 0 && remaining <= 5000;
+    hero.classList.toggle('demo-started', hidden);
+    if (hidden) {
+      expiryTimer = setTimeout(syncOverlay, remaining);
+    } else {
+      hiddenUntil = 0;
+      allowed = false;
+      try { sessionStorage.removeItem(expiryKey); } catch (_) {}
+      gate();
+    }
+  }
+  video.autoplay = false;
+  function gate() {
+    if (window.AFMP && window.AFMP.setUserPaused) window.AFMP.setUserPaused(video, !allowed);
+    if (!allowed) video.pause();
+  }
+  video.addEventListener('play', gate);
+  gate();
+  syncOverlay();
+  document.addEventListener('visibilitychange', syncOverlay);
+  function queueDemo(event) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    hiddenUntil = Date.now() + 5000;
+    allowed = true;
+    try {
+      sessionStorage.setItem(key, String(Date.now()));
+      sessionStorage.setItem(expiryKey, String(hiddenUntil));
+    } catch (_) {}
+    syncOverlay();
+  }
+  launch.addEventListener('click', queueDemo);
+  var actionButton = document.querySelector('.action-flow-button');
+  if (actionButton) actionButton.addEventListener('click', queueDemo);
+  window.addEventListener('pageshow', function () {
+    syncOverlay();
+    var intent = 0;
+    try { intent = Number(sessionStorage.getItem(key)); sessionStorage.removeItem(key); } catch (_) {}
+    if (!intent || Date.now() - intent > 120000) return;
+    hiddenUntil = Date.now() + 5000;
+    try { sessionStorage.setItem(expiryKey, String(hiddenUntil)); } catch (_) {}
+    syncOverlay();
+    allowed = true;
+    hero.classList.add('demo-started');
+    gate();
+    requestAnimationFrame(function () {
+      hero.scrollIntoView({ block: 'center', behavior: 'instant' });
+      video.muted = true;
+      var playback = video.play();
+      if (playback) playback.catch(function () {
+        // Retain the in-page play control if browser autoplay is unavailable.
+        hero.classList.remove('is-playing');
+      });
+    });
+  });
+})();
+</script>
+<style id="demo-invitation-attention">
+.hero-demo-prompt { position: relative; isolation: isolate; overflow: hidden; }
+.hero-demo-prompt > * { position: relative; z-index: 1; }
+.hero-demo-prompt::after {
+  content: ''; position: absolute; inset: -50%;
+  background: linear-gradient(110deg,transparent 42%,rgba(139,232,255,.2) 49%,rgba(255,255,255,.25) 50%,transparent 58%);
+  translate: -80% 0; pointer-events: none;
+}
+.hero-demo-icon::after {
+  content: ''; position: absolute; inset: -9px; border: 2px solid rgba(77,215,255,.7);
+  border-radius: 50%; pointer-events: none; opacity: 0;
+}
+@keyframes demoInvitationPulse {
+  0%, 65%, 100% { box-shadow: 0 12px 50px rgba(0,0,0,.35),0 0 0 rgba(0,170,255,0); }
+  25% { box-shadow: 0 12px 50px rgba(0,0,0,.35),0 0 38px rgba(0,170,255,.5); }
+}
+@keyframes demoPlayRipple {
+  0% { scale: .9; opacity: 0; }
+  15% { opacity: .8; }
+  65%,100% { scale: 1.45; opacity: 0; }
+}
+@keyframes demoInvitationSweep {
+  0%,30% { translate: -80% 0; }
+  75%,100% { translate: 80% 0; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hero-demo-prompt { animation: demoInvitationPulse 2.5s ease-in-out infinite; }
+  .hero-demo-prompt::after { animation: demoInvitationSweep 3.5s ease-in-out infinite; }
+  .hero-demo-icon::after { animation: demoPlayRipple 2.5s ease-out infinite; }
+}
+</style>
+<style id="inside-section-button">
+.inside-button-wrap { display: flex; justify-content: center; padding: 0 1rem; margin: -2.5rem auto 2rem; position: relative; z-index: 2; }
+</style>
+<style id="see-action-flow">
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button {
+  position: relative; isolation: isolate; overflow: hidden; border-radius: 100px;
+  padding: .85rem 2.8rem; gap: 0;
+  transition: border-color .6s,border-radius .6s,color .6s,scale .2s;
+}
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button:hover,
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button:focus-visible { border-radius: 12px; border-color: transparent; color: white; }
+.action-flow-button .flow-label { position: relative; z-index: 3; transform: translateX(-.65rem); transition: transform .8s ease-out; }
+.action-flow-button .flow-circle { position: absolute; z-index: 2; top: 50%; left: 50%; width: 16px; height: 16px; translate: -50% -50%; border-radius: 50%; background: #007cce; opacity: 0; pointer-events: none; transition: width .8s cubic-bezier(.19,1,.22,1),height .8s cubic-bezier(.19,1,.22,1),opacity .8s; }
+.action-flow-button .flow-arriving,
+.action-flow-button .flow-leaving { position: absolute; z-index: 4; top: 50%; translate: 0 -50%; width: 16px; height: 16px; color: currentColor; transition: left .8s cubic-bezier(.34,1.56,.64,1),right .8s cubic-bezier(.34,1.56,.64,1); }
+.action-flow-button .flow-arriving { left: -25%; }
+.action-flow-button .flow-leaving { right: 16px; }
+.action-flow-button svg { width: 16px; height: 16px; }
+.action-flow-button:is(:hover,:focus-visible) .flow-arriving { left: 16px; }
+.action-flow-button:is(:hover,:focus-visible) .flow-leaving { right: -25%; }
+.action-flow-button:is(:hover,:focus-visible) .flow-label { transform: translateX(.65rem); }
+.action-flow-button:is(:hover,:focus-visible) .flow-circle { width: 350px; height: 350px; opacity: 1; }
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button:active { scale: .95; }
+@media(prefers-reduced-motion:reduce) {
+  :is(.inside-button-wrap,.character-links-grid) .action-flow-button,
+  .action-flow-button .flow-label,.action-flow-button .flow-circle,
+  .action-flow-button .flow-arriving,.action-flow-button .flow-leaving { transition: none; }
+}
+</style>
+<style id="action-flow-outline">
+html :is(.inside-button-wrap,.character-links-grid) .action-flow-button > .gleam-edge,
+html :is(.inside-button-wrap,.character-links-grid) .action-flow-button > .gleam-speckle,
+html :is(.inside-button-wrap,.character-links-grid) .action-flow-button > .gleam-sheen { z-index: 6 !important; pointer-events: none; }
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button:hover,
+:is(.inside-button-wrap,.character-links-grid) .action-flow-button:focus-visible { border-color: rgba(80,203,255,.65); }
+</style>
+<script id="section-referral-tracking">
+(function () {
+  function slug(value) {
+    return String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 70);
+  }
+  function trackLinks() {
+    var counts = {};
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      var url;
+      try { url = new URL(link.href); } catch (_) { return; }
+      if (url.searchParams.get('ref') !== '473') return;
+      if (link.matches('.coupon-btn')) return;
+      var existing = url.searchParams.get('utm_content');
+      if (existing && !link.dataset.sectionTracking) return;
+      var section = link.closest('section[id],.hero-media,.hero,.offer-band,.quick-nav,header,footer');
+      var area = section ? (section.id || (section.classList.contains('hero-media') ? 'hero_demo' :
+        section.classList.contains('offer-band') ? 'special_offer' :
+        section.classList.contains('quick-nav') ? 'section_navigation' :
+        section.tagName.toLowerCase())) : 'page';
+      var type = link.matches('.clip-product-link,.hero-demo-launch,.ob-media,.clip-store-caption') ||
+        link.querySelector('video,img') ? 'clip' :
+        link.matches('.coupon-btn') ? 'coupon' :
+        link.matches('.mocap-divider-link') ? 'divider' :
+        link.matches('.mocap-text-link') ? 'text' : 'button';
+      var label = link.getAttribute('aria-label') || link.textContent.trim();
+      if (type === 'clip') {
+        var host = link.closest('.feature-row,.hero-media,.hero-side,.offer-band');
+        var tag = host && host.querySelector('.media-tag,h3,h2');
+        var video = host && host.querySelector('video');
+        label = tag ? tag.textContent : video ? new URL(video.currentSrc || video.src || video.dataset.afmpSrc, location.href).pathname.split('/').pop() : label;
+      }
+      var base = slug(area) + '_' + type + '_' + (slug(label) || 'link');
+      counts[base] = (counts[base] || 0) + 1;
+      var content = base + '_' + counts[base];
+      if (type === 'text') {
+        var sectionIds = Array.from(document.querySelectorAll('section[id],.hero-media,.hero,.offer-band,.quick-nav,header,footer'));
+        var sectionCode = Math.max(0, sectionIds.indexOf(section)).toString(36);
+        var textLinks = Array.from(document.querySelectorAll('.mocap-text-link'));
+        content = 't' + sectionCode + '_' + Math.max(0, textLinks.indexOf(link)).toString(36);
+      }
+      url.searchParams.set('utm_content', content);
+      url.searchParams.delete('ref');
+      url.searchParams.set('ref', '473');
+      link.dataset.sectionTracking = content;
+      if (link.href !== url.href) link.href = url.href;
+      if (link.hasAttribute('data-href')) link.setAttribute('data-href', url.href);
+    });
+  }
+  trackLinks();
+  var queued = false;
+  new MutationObserver(function () {
+    if (queued) return;
+    queued = true;
+    queueMicrotask(function () { queued = false; trackLinks(); });
+  }).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+<script id="content-link-cooldown">
+(function () {
+  var key = 'mocap:content-link-cooldown:' + location.pathname;
+  var selector = 'a.mocap-text-link,a.prod-link,a.clip-product-link,a.clip-store-caption,a.hero-demo-launch,a.ob-media';
+  var until = 0, timer;
+  try { until = Number(sessionStorage.getItem(key)); } catch (_) {}
+  function sync() {
+    clearTimeout(timer);
+    var active = until > Date.now();
+    document.querySelectorAll(selector).forEach(function (link) {
+      if (active) {
+        if (!link.hasAttribute('data-cooldown-tab')) {
+          link.setAttribute('data-cooldown-tab', link.getAttribute('tabindex') || '');
+        }
+        link.setAttribute('aria-disabled', 'true');
+        link.setAttribute('tabindex', '-1');
+        link.classList.add('content-link-cooling');
+      } else if (link.hasAttribute('data-cooldown-tab')) {
+        var previous = link.getAttribute('data-cooldown-tab');
+        if (previous) link.setAttribute('tabindex', previous); else link.removeAttribute('tabindex');
+        link.removeAttribute('aria-disabled');
+        link.removeAttribute('data-cooldown-tab');
+        link.classList.remove('content-link-cooling');
+      }
+    });
+    if (active) timer = setTimeout(sync, until - Date.now());
+  }
+  function intercept(event) {
+    var link = event.target.closest && event.target.closest('a[href]');
+    if (!link) return;
+    if (until > Date.now() && link.matches(selector)) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      return;
+    }
+    if (until > Date.now() || (event.type === 'auxclick' && event.button !== 1)) return;
+    until = Date.now() + 180000;
+    try { sessionStorage.setItem(key, String(until)); } catch (_) {}
+    // Let the initiating click finish before disabling the remaining content links.
+    queueMicrotask(sync);
+  }
+  window.addEventListener('click', intercept, true);
+  window.addEventListener('auxclick', intercept, true);
+  window.addEventListener('pageshow', sync);
+  document.addEventListener('visibilitychange', sync);
+  new MutationObserver(sync).observe(document.body, {childList: true, subtree: true});
+  sync();
+})();
+</script>
+<style>
+a.content-link-cooling { cursor: default !important; }
+</style>
+<style id="compact-character-buttons">
+body .character-links-grid .character-page-button {
+  padding: .55rem 2.5rem !important;
+  min-height: 0 !important;
+  font-size: .78rem !important;
+  line-height: 1.3 !important;
+}
+body .character-links-grid { gap: .65rem; }
+body .character-page-button svg { width: 14px; height: 14px; }
+</style>
+<style id="character-buttons-rail-alignment">
+body .hero-center > .character-links-panel {
+  flex: 1 1 auto;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 1.2rem clamp(.5rem,2vw,1.5rem);
+}
+body .character-links-panel h2 { margin-bottom: .75rem; }
+body .character-links-panel .character-links-grid {
+  flex: 1;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-template-rows: repeat(5,minmax(52px,1fr));
+  align-items: center;
+  column-gap: clamp(.6rem,2vw,1.5rem);
+  row-gap: .6rem;
+}
+body .character-links-grid .character-page-button:nth-child(odd) { justify-self: start; }
+body .character-links-grid .character-page-button:nth-child(even) { justify-self: end; }
+@media(max-width:700px) {
+  body .hero-center > .character-links-panel { flex: none; padding-block: 1.5rem; }
+  body .character-links-panel .character-links-grid { grid-template-rows: repeat(5,auto); }
+}
+@media(max-width:380px) {
+  body .character-links-grid .character-page-button { padding-inline: 1.7rem !important; font-size: .7rem !important; }
+}
+</style>
+<style id="character-buttons-no-outline-effect">
+body .character-links-grid .character-page-button,
+body .character-links-grid .character-page-button:hover {
+  outline: none !important;
+  animation: none !important;
+}
+body .character-links-grid .character-page-button > .gleam-edge,
+body .character-links-grid .character-page-button > .fx-ring {
+  display: none !important;
+}
+body .character-links-grid .character-page-button:focus-visible {
+  outline: 2px solid #73d8ff !important;
+  outline-offset: 4px !important;
+}
+</style>
+<style id="character-buttons-no-pattern">
+body .character-links-grid .character-page-button > .gleam-speckle,
+body .character-links-grid .character-page-button > .fx-dots {
+  display: none !important;
+  animation: none !important;
+}
+</style>
+<style id="character-buttons-no-inner-glow">
+body .character-links-grid .character-page-button > .gleam-breath,
+body .character-links-grid .character-page-button > .gleam-sheen,
+body .character-links-grid .character-page-button > .fx-pool {
+  display: none !important;
+  animation: none !important;
+}
+body .character-links-grid .character-page-button,
+body .character-links-grid .character-page-button:hover,
+body .character-links-grid .character-page-button:focus-visible {
+  box-shadow: none !important;
+}
+</style>
+<style id="character-buttons-close-together">
+body .hero-center > .character-links-panel {
+  flex: 0 0 auto !important;
+  margin-block: auto !important;
+}
+body .character-links-panel .character-links-grid {
+  flex: 0 0 auto !important;
+  grid-template-rows: repeat(5,auto) !important;
+  row-gap: .55rem !important;
+  column-gap: .65rem !important;
+  align-content: start !important;
+}
+</style>
+<style id="character-dark-buttons">
+body .character-links-grid .character-page-button { padding-block: .8rem !important; }
+</style>
+<style id="character-uiverse-glow">
+/* From Uiverse.io by cssbuttons-io, scoped to character links. */
+body .character-links-grid .character-page-button {
+  --glow-color: rgb(217,176,255);
+  --glow-spread-color: rgba(191,123,255,.781);
+  --enhanced-glow-color: rgb(231,206,255);
+  --btn-color: rgb(100,61,136);
+  position: relative !important;
+  overflow: visible !important;
+  border: .25em solid var(--glow-color) !important;
+  padding: 1em 3em !important;
+  color: var(--glow-color) !important;
+  font-size: 15px !important;
+  font-weight: bold !important;
+  background: var(--btn-color) !important;
+  border-radius: 1em !important;
+  box-shadow: 0 0 1em .25em var(--glow-color),0 0 4em 1em var(--glow-spread-color),inset 0 0 .75em .25em var(--glow-color) !important;
+  text-shadow: 0 0 .5em var(--glow-color);
+  transition: color .3s,background-color .3s,box-shadow .3s !important;
+}
+html body .character-links-grid .character-page-button::after {
+  pointer-events: none; content: '' !important; display: block !important;
+  position: absolute; top: 120%; left: 0; height: 100%; width: 100%;
+  background: var(--glow-spread-color); filter: blur(2em); opacity: .7;
+  transform: perspective(1.5em) rotateX(35deg) scale(1,.6);
+  border: 0; border-radius: 0;
+}
+body .character-links-grid .character-page-button:hover,
+body .character-links-grid .character-page-button:focus-visible {
+  color: var(--btn-color) !important;
+  background: var(--glow-color) !important;
+  border-radius: 1em !important;
+  box-shadow: 0 0 1em .25em var(--glow-color),0 0 4em 2em var(--glow-spread-color),inset 0 0 .75em .25em var(--glow-color) !important;
+}
+body .character-links-grid .character-page-button:active {
+  box-shadow: 0 0 .6em .25em var(--glow-color),0 0 2.5em 2em var(--glow-spread-color),inset 0 0 .5em .25em var(--glow-color) !important;
+}
+body .character-links-grid .character-page-button > .flow-circle { display: none !important; }
+@media(prefers-reduced-motion:reduce) {
+  body .character-links-grid .character-page-button { transition: none !important; }
+}
+</style>
+<style id="character-subtle-glow">
+body .character-links-grid .character-page-button {
+  border: 1px solid rgba(187,145,224,.5) !important;
+  padding: .7rem 2rem !important;
+  background: #181329 !important;
+  color: #e5d4f4 !important;
+  font-size: .8rem !important;
+  border-radius: 14px !important;
+  text-shadow: none !important;
+  box-shadow: inset 0 0 10px rgba(166,103,224,.08),0 0 8px rgba(166,103,224,.12) !important;
+  overflow: hidden !important;
+}
+html body .character-links-grid .character-page-button::after { display: none !important; }
+body .character-links-grid .character-page-button:hover,
+body .character-links-grid .character-page-button:focus-visible {
+  color: #fff !important;
+  background: #2c1e40 !important;
+  border-radius: 14px !important;
+  box-shadow: inset 0 0 12px rgba(166,103,224,.1),0 0 14px rgba(166,103,224,.25) !important;
+}
+body .character-links-grid .character-page-button:active {
+  box-shadow: inset 0 0 8px rgba(166,103,224,.15) !important;
+}
+body .character-links-grid .character-page-button .flow-label { transform: none !important; }
+body .character-links-grid .character-page-button .flow-arriving { display: none !important; }
+body .character-links-grid .character-page-button .flow-leaving { right: 13px !important; }
+</style>
+<style id="character-rotating-lights">
+/* From Uiverse.io by Navarog21, adapted for character links. */
+body .character-links-grid .navarog-character-button {
+  --sunGradient: linear-gradient(60deg,#3d3393 0%,#2b76b9 37%,#2cacd1 65%,#35eb93 100%);
+  --moonGradient: linear-gradient(to top,#cc208e 0%,#6713d2 100%);
+  display: flex; justify-content: center; align-items: center;
+  position: relative !important; isolation: isolate; width: 100%; height: 50px; min-height: 50px !important;
+  padding: 0 !important; color: white !important; font-size: .8rem !important;
+  font-weight: bold; text-transform: uppercase; border-radius: 15px !important;
+  background: transparent !important; transition: box-shadow .2s !important;
+  overflow: hidden !important; border: 4px solid black !important;
+  box-shadow: none !important; text-shadow: none !important;
+}
+body .character-links-grid .navarog-character-button:hover,
+body .character-links-grid .navarog-character-button:focus-visible {
+  background: transparent !important; border-radius: 15px !important;
+  box-shadow: -15px -15px 500px rgba(255,255,255,.35) !important;
+}
+.navarog-character-button .character-state {
+  position: absolute; inset: 9% 7.5%; display: flex; justify-content: center;
+  align-items: center; border-radius: inherit; transition: .4s;
+  border: 4px solid black; background: rgba(33,33,33,.85); z-index: 2;
+  padding: .2rem .4rem; text-align: center;
+}
+.navarog-character-button .character-sun { display: none; }
+.navarog-character-button:is(:hover,:focus-visible) .character-sun { display: flex; }
+.navarog-character-button:is(:hover,:focus-visible) .character-moon { visibility: hidden; }
+.navarog-character-button .character-light { position: absolute; z-index: 1; flex-shrink: 0; transition: background .4s; border-radius: inherit; background: var(--moonGradient); pointer-events: none; }
+.navarog-character-button .character-light-1 { width: 60px; height: 500px; transform: rotate(50deg); }
+.navarog-character-button .character-light-2 { width: 75px; height: 500px; transform: rotate(110deg); }
+.navarog-character-button .character-light-3 { width: 40px; height: 260px; }
+.navarog-character-button .character-light-4 { width: 24px; height: 220px; transform: rotate(100deg); }
+.navarog-character-button:is(:hover,:focus-visible) .character-light { background: var(--sunGradient); }
+@keyframes characterLightRotation { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media(prefers-reduced-motion:no-preference) {
+  .navarog-character-button:is(:hover,:focus-visible) .character-light-1 { animation: characterLightRotation 1s linear reverse infinite; }
+  .navarog-character-button:is(:hover,:focus-visible) .character-light-2 { animation: characterLightRotation 2s linear infinite; }
+  .navarog-character-button:is(:hover,:focus-visible) .character-light-3 { animation: characterLightRotation 10s linear reverse infinite; }
+  .navarog-character-button:is(:hover,:focus-visible) .character-light-4 { animation: characterLightRotation 3s linear infinite; }
+}
+</style>
+<style id="character-combined-flow">
+.navarog-character-button .character-state { overflow: hidden; }
+.navarog-character-button .combined-flow-fill {
+  position: absolute; z-index: 0; top: 50%; left: 50%; width: 16px; height: 16px;
+  border-radius: 50%; background: rgba(0,124,206,.65); translate: -50% -50%;
+  opacity: 0; pointer-events: none; transition: width .8s,height .8s,opacity .8s;
+}
+.navarog-character-button .combined-flow-label { position: relative; z-index: 4; transition: transform .8s ease-out; }
+.navarog-character-button .combined-flow-arriving,
+.navarog-character-button .combined-flow-leaving {
+  position: absolute; z-index: 5; top: 50%; translate: 0 -50%; width: 14px; height: 14px;
+  pointer-events: none; transition: left .8s cubic-bezier(.34,1.56,.64,1),right .8s cubic-bezier(.34,1.56,.64,1);
+}
+.navarog-character-button .combined-flow-arriving { left: -25%; }
+.navarog-character-button .combined-flow-leaving { right: 16px; }
+.navarog-character-button:is(:hover,:focus-visible) .combined-flow-fill { width: 350px; height: 350px; opacity: 1; }
+.navarog-character-button:is(:hover,:focus-visible) .combined-flow-label { transform: translateX(.6rem); }
+.navarog-character-button:is(:hover,:focus-visible) .combined-flow-arriving { left: 16px; }
+.navarog-character-button:is(:hover,:focus-visible) .combined-flow-leaving { right: -25%; }
+@media(prefers-reduced-motion:reduce) {
+  .navarog-character-button .combined-flow-fill,.navarog-character-button .combined-flow-label,
+  .navarog-character-button .combined-flow-arriving,.navarog-character-button .combined-flow-leaving { transition: none; }
+}
+</style>
+<style id="character-lights-page-colors">
+body .character-links-grid .navarog-character-button {
+  --moonGradient: linear-gradient(to top,#034078 0%,#087088 100%);
+  --sunGradient: linear-gradient(60deg,#02264b 0%,#044e85 37%,#086b9e 65%,#249bb4 100%);
+}
+body .character-links-grid .navarog-character-button .character-state {
+  background: rgba(2,10,20,.96);
+  color: #e7f6ff;
+}
+</style>
+<style id="character-tight-outer-spacing">
+body .hero-center > .character-links-panel {
+  padding: .5rem .35rem !important;
+}
+body .character-links-panel h2 { margin-bottom: .45rem !important; }
+body .character-links-panel .character-links-grid {
+  row-gap: .3rem !important;
+  column-gap: .35rem !important;
+}
+</style>
 </body>
 </html>
