@@ -8619,6 +8619,8 @@ html.embedded-page body { color-scheme: dark; }
 <script id="apply-offer-settings">
 (function () {
   var settings = JSON.parse(document.getElementById('offer-settings').textContent);
+  // the prices may be typed with or without the dollar sign
+  ['regularPrice', 'salePrice'].forEach(function (k) { settings[k] = String(settings[k]).replace(/^\s*\$\s*/, ''); });
   document.querySelectorAll('.offer-band .so-title').forEach(function (el) { el.textContent = settings.title; });
   document.querySelectorAll('.coupon-discount').forEach(function (el) { el.textContent = settings.discount; });
   document.querySelectorAll('.coupon-code').forEach(function (el) { el.textContent = settings.couponCode; });
@@ -8791,7 +8793,7 @@ html.embedded-page body { color-scheme: dark; }
      Nothing runs until the source holds a number, so a typo leaves the existing
      text in place instead of blanking it. */
   var PRICE_FMT = {
-    usd: function (n) { return '$' + String(n); },
+    usd: function (n) { return '$' + (n % 1 ? n.toFixed(2) : String(n)); },
     usd2: function (n) { return '$' + n.toFixed(2); },
     plain: function (n) { return String(n); }
   };
